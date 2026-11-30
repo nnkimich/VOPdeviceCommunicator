@@ -1,15 +1,14 @@
 ﻿using System.Reflection;
-using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
 
 // General Information about an assembly is controlled through the following 
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
-[assembly: AssemblyTitle("ZirconMasterS Communicator")]
+[assembly: AssemblyTitle("E15Communicator")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("Vop")]
-[assembly: AssemblyProduct("ZirconMasterS Communicator")]
+[assembly: AssemblyProduct("E15Communicator")]
 [assembly: AssemblyCopyright("Copyright © Vop 2013")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
@@ -20,7 +19,7 @@ using System.Runtime.InteropServices;
 [assembly: ComVisible(false)]
 
 // The following GUID is for the ID of the typelib if this project is exposed to COM
-[assembly: Guid("94e6900d-142f-46b8-b7da-c667b701dd7b")]
+[assembly: Guid("bddfb54e-6e2d-465d-8903-93b560818e84")]
 
 // Version information for an assembly consists of the following four values:
 //

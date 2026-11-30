@@ -1,0 +1,159 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{8E09BD19-4E82-482A-81A0-37A3B1932D13}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>E3000Communicator</RootNamespace>
+    <AssemblyName>E3000Communicator</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="SerialPortTest, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <ExecutableExtension>.exe</ExecutableExtension>
+      <HintPath>..\SerialPortTest\bin\Release\SerialPortTest.exe</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="E3000UserProgram.cs" />
+    <Compile Include="ErrorsFormE3000.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ErrorsFormE3000.Designer.cs">
+      <DependentUpon>ErrorsFormE3000.cs</DependentUpon>
+    </Compile>
+    <Compile Include="fullUserProgram.cs" />
+    <Compile Include="Limits.cs" />
+    <Compile Include="LiveControlForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LiveControlForm.Designer.cs">
+      <DependentUpon>LiveControlForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LiveProgramForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LiveProgramForm.Designer.cs">
+      <DependentUpon>LiveProgramForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SelectComPortForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SelectComPortForm.Designer.cs">
+      <DependentUpon>SelectComPortForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="E3000Communicator.cs" />
+    <Compile Include="MainE3000CommForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainE3000CommForm.Designer.cs">
+      <DependentUpon>MainE3000CommForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormEditorUserPrograms.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormEditorUserPrograms.Designer.cs">
+      <DependentUpon>FormEditorUserPrograms.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SelectForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SelectForm.Designer.cs">
+      <DependentUpon>SelectForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserProgramError.cs" />
+    <Compile Include="UserProgramForEdit.cs" />
+    <Compile Include="UserProgramItem.cs" />
+    <EmbeddedResource Include="ErrorsFormE3000.resx">
+      <DependentUpon>ErrorsFormE3000.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LiveControlForm.resx">
+      <DependentUpon>LiveControlForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LiveProgramForm.resx">
+      <DependentUpon>LiveProgramForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SelectComPortForm.resx">
+      <DependentUpon>SelectComPortForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainE3000CommForm.resx">
+      <DependentUpon>MainE3000CommForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormEditorUserPrograms.resx">
+      <DependentUpon>FormEditorUserPrograms.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="SelectForm.resx">
+      <DependentUpon>SelectForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

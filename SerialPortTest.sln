@@ -1,0 +1,64 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 14
+VisualStudioVersion = 14.0.25420.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SerialPortTest", "SerialPortTest\SerialPortTest.csproj", "{1985AF3E-8FEA-4DEB-A94D-F04DDD07FFE3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "E1000Communicator", "E1000Communicator\E1000Communicator.csproj", "{8E09BD19-4E82-482A-81A0-37A3B1932D13}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "E10Communicator", "E10Communicator\E10Communicator.csproj", "{E97FD7DB-0AA9-4AD0-B384-CB1BF059DA4B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZirconMasterS Communicator", "ZirconMasterS Communicator\ZirconMasterS Communicator.csproj", "{4FBB2950-372C-4FF3-9575-B71D40E5060B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PIC16F1509GeneratorComm", "PIC16F1509GeneratorComm\PIC16F1509GeneratorComm.csproj", "{0EC97C08-FF14-4BB6-AD8C-E18AEE26CCDE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PIC16F1509GenWithAutoMode", "PIC16F1509GenWithAutoMode\PIC16F1509GenWithAutoMode.csproj", "{E985513E-0B88-4A0E-AE9D-C3360E27D74B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StepMotorControl", "StepMotorControl\StepMotorControl.csproj", "{ABD44387-B574-40B5-9272-2EAC22E8162C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MHS5200Communicator", "MHS5200Communicator\MHS5200Communicator.csproj", "{C9509B98-F2B6-4B57-A151-41A202EFC00D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1985AF3E-8FEA-4DEB-A94D-F04DDD07FFE3}.Debug|x86.ActiveCfg = Debug|x86
+		{1985AF3E-8FEA-4DEB-A94D-F04DDD07FFE3}.Debug|x86.Build.0 = Debug|x86
+		{1985AF3E-8FEA-4DEB-A94D-F04DDD07FFE3}.Release|x86.ActiveCfg = Release|x86
+		{1985AF3E-8FEA-4DEB-A94D-F04DDD07FFE3}.Release|x86.Build.0 = Release|x86
+		{8E09BD19-4E82-482A-81A0-37A3B1932D13}.Debug|x86.ActiveCfg = Debug|x86
+		{8E09BD19-4E82-482A-81A0-37A3B1932D13}.Debug|x86.Build.0 = Debug|x86
+		{8E09BD19-4E82-482A-81A0-37A3B1932D13}.Release|x86.ActiveCfg = Release|x86
+		{8E09BD19-4E82-482A-81A0-37A3B1932D13}.Release|x86.Build.0 = Release|x86
+		{E97FD7DB-0AA9-4AD0-B384-CB1BF059DA4B}.Debug|x86.ActiveCfg = Debug|x86
+		{E97FD7DB-0AA9-4AD0-B384-CB1BF059DA4B}.Debug|x86.Build.0 = Debug|x86
+		{E97FD7DB-0AA9-4AD0-B384-CB1BF059DA4B}.Release|x86.ActiveCfg = Release|x86
+		{E97FD7DB-0AA9-4AD0-B384-CB1BF059DA4B}.Release|x86.Build.0 = Release|x86
+		{4FBB2950-372C-4FF3-9575-B71D40E5060B}.Debug|x86.ActiveCfg = Debug|x86
+		{4FBB2950-372C-4FF3-9575-B71D40E5060B}.Debug|x86.Build.0 = Debug|x86
+		{4FBB2950-372C-4FF3-9575-B71D40E5060B}.Release|x86.ActiveCfg = Release|x86
+		{4FBB2950-372C-4FF3-9575-B71D40E5060B}.Release|x86.Build.0 = Release|x86
+		{0EC97C08-FF14-4BB6-AD8C-E18AEE26CCDE}.Debug|x86.ActiveCfg = Debug|x86
+		{0EC97C08-FF14-4BB6-AD8C-E18AEE26CCDE}.Debug|x86.Build.0 = Debug|x86
+		{0EC97C08-FF14-4BB6-AD8C-E18AEE26CCDE}.Release|x86.ActiveCfg = Release|x86
+		{0EC97C08-FF14-4BB6-AD8C-E18AEE26CCDE}.Release|x86.Build.0 = Release|x86
+		{E985513E-0B88-4A0E-AE9D-C3360E27D74B}.Debug|x86.ActiveCfg = Debug|x86
+		{E985513E-0B88-4A0E-AE9D-C3360E27D74B}.Debug|x86.Build.0 = Debug|x86
+		{E985513E-0B88-4A0E-AE9D-C3360E27D74B}.Release|x86.ActiveCfg = Release|x86
+		{E985513E-0B88-4A0E-AE9D-C3360E27D74B}.Release|x86.Build.0 = Release|x86
+		{ABD44387-B574-40B5-9272-2EAC22E8162C}.Debug|x86.ActiveCfg = Debug|x86
+		{ABD44387-B574-40B5-9272-2EAC22E8162C}.Debug|x86.Build.0 = Debug|x86
+		{ABD44387-B574-40B5-9272-2EAC22E8162C}.Release|x86.ActiveCfg = Release|x86
+		{ABD44387-B574-40B5-9272-2EAC22E8162C}.Release|x86.Build.0 = Release|x86
+		{C9509B98-F2B6-4B57-A151-41A202EFC00D}.Debug|x86.ActiveCfg = Debug|x86
+		{C9509B98-F2B6-4B57-A151-41A202EFC00D}.Debug|x86.Build.0 = Debug|x86
+		{C9509B98-F2B6-4B57-A151-41A202EFC00D}.Release|x86.ActiveCfg = Release|x86
+		{C9509B98-F2B6-4B57-A151-41A202EFC00D}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -33,6 +33,11 @@ namespace E3000Communicator
             MessageBox.Show(text);
             Environment.Exit(code);
         }
+        public bool IsTransferInProgress
+        {
+            get { return receiveThread != null && receiveThread.IsAlive; }
+        }
+
         public MainE15CommForm()
         {
             InitializeComponent();

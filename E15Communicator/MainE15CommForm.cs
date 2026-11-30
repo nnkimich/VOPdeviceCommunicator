@@ -27,6 +27,11 @@ namespace E15Communicator
             MessageBox.Show(text);
             Environment.Exit(code);
         }
+        public bool IsTransferInProgress
+        {
+            get { return receiveThread != null && receiveThread.IsAlive; }
+        }
+
         public MainE15CommForm()
         {
             InitializeComponent();
@@ -34,7 +39,7 @@ namespace E15Communicator
             {
                 button9.Visible = false;
             }
-            this.Text = "E20 Communicator via USB serial port " + E1000CommunicatorData.port;
+            this.Text = "E15 Communicator via COM port " + E1000CommunicatorData.port;
             COMDescription = (E1000CommunicatorData.port + " is openning succesfully\r\n");
             textBox1.AppendText(COMDescription);
         }
@@ -158,7 +163,7 @@ namespace E15Communicator
         {
             if (E1000CommunicatorData.isE1000)
             {
-                openFileDialog1.Title = "Read E20 firmware from .hex file :";
+                openFileDialog1.Title = "Read E15 firmware from .hex file :";
             }
             else
             {
@@ -242,12 +247,12 @@ namespace E15Communicator
             if (E1000CommunicatorData.isE1000)
             {
                 textBox1.AppendText(COMDescription);
-                textBox1.AppendText("To transfer firmware to  E20 do this  steps:\r\n");
-                textBox1.AppendText("   1. Power off E20\r\n");
-                textBox1.AppendText("   2. Press  Encoder on E20\r\n");
-                textBox1.AppendText("   3. With pressed Encoder  Power on E20\r\n");
-                textBox1.AppendText("   4. Release Encoder  on E20 after 5sec\r\n");
-                textBox1.AppendText("   5. Press button Upgrade on E20Communicator\r\n");
+                textBox1.AppendText("To transfer firmware to E15, follow these steps:\r\n");
+                textBox1.AppendText("   1. Power off E15\r\n");
+                textBox1.AppendText("   2. Press the encoder on E15\r\n");
+                textBox1.AppendText("   3. With the encoder pressed, power on E15\r\n");
+                textBox1.AppendText("   4. Release the encoder after 5 seconds\r\n");
+                textBox1.AppendText("   5. Press Upgrade in E15 Communicator\r\n");
             }
             else
             {
@@ -680,7 +685,7 @@ namespace E15Communicator
                 error("Bad respond to $A* ->" + sa, 5);
             }
 
-            string rep = " CeramicMaster E20 ver=" + sa.Substring(5, 2);
+            string rep = " CeramicMaster E15 ver=" + sa.Substring(5, 2);
             if (sa.EndsWith("0"))
             {
                 rep = rep + " StandByNoMove";
@@ -700,7 +705,7 @@ namespace E15Communicator
             this.Invoke(new StringParamDelegate(AppendTextToTextBox), new object[] { rep + "\r\n" });
             if (!sa.EndsWith("0"))
             {
-                error("Bad program E20 mode for log download ->" + sa, 5);
+                error("Bad program E15 mode for log download ->" + sa, 5);
             }
             delayMs(200);
             SerialPortTest.SerialPortTest.myPort.WriteLine("$D*");
@@ -839,7 +844,7 @@ namespace E15Communicator
                 error("Bad respond to $A* ->" + sa, 5);
             }
 
-            string rep = " CeramicMaster E20 ver=" + sa.Substring(5, 2);
+            string rep = " CeramicMaster E15 ver=" + sa.Substring(5, 2);
             if (sa.EndsWith("0"))
             {
                 rep = rep + " StandByNoMove";
@@ -859,7 +864,7 @@ namespace E15Communicator
             this.Invoke(new StringParamDelegate(AppendTextToTextBox), new object[] { rep + "\r\n" });
             if (!sa.EndsWith("0"))
             {
-                error("Bad program E20 mode for log download ->" + sa, 5);
+                error("Bad program E15 mode for log download ->" + sa, 5);
             }
             delayMs(200);
             SerialPortTest.SerialPortTest.myPort.WriteLine("$C*");
@@ -985,7 +990,7 @@ namespace E15Communicator
                 error("Bad respond to $A* ->" + sa, 5);
             }
 
-            string rep = " CeramicMaster E20 ver=" + sa.Substring(5, 2);
+            string rep = " CeramicMaster E15 ver=" + sa.Substring(5, 2);
             if (sa.EndsWith("0"))
             {
                 rep = rep + " StandByNoMove";
@@ -1005,7 +1010,7 @@ namespace E15Communicator
             this.Invoke(new StringParamDelegate(AppendTextToTextBox), new object[] { rep + "\r\n" });
             if (!sa.EndsWith("0"))
             {
-                error("Bad program E20 mode for log download ->" + sa, 5);
+                error("Bad program E15 mode for log download ->" + sa, 5);
             }
             delayMs(200);
             SerialPortTest.SerialPortTest.myPort.WriteLine("$B*");
@@ -1278,7 +1283,7 @@ namespace E15Communicator
         private void buttonLiveProgram_Click(object sender, EventArgs e)
         {
             LiveProgramForm lp = new LiveProgramForm();
-            lp.Text = "CeramicMaster E20 live programming via USB serial port " + E1000CommunicatorData.port;
+            lp.Text = "CeramicMaster E15 live programming via COM port " + E1000CommunicatorData.port;
             lp.ShowDialog();
         }
 

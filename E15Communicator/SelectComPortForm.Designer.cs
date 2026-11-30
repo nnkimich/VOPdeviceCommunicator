@@ -63,7 +63,7 @@
             this.Controls.Add(this.ComPortListBox);
             this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "SelectComPortForm";
-            this.Text = "E20 Communicator - Select COM Port";
+            this.Text = "E15 Communicator - Select COM Port";
             this.ResumeLayout(false);
 
         }

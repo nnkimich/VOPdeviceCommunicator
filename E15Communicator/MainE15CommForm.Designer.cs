@@ -257,7 +257,7 @@
             this.Controls.Add(this.button2);
             this.Controls.Add(this.textBox1);
             this.Margin = new System.Windows.Forms.Padding(4);
-            this.Name = "MainE20CommForm";
+            this.Name = "MainE15CommForm";
             this.Text = "Form2";
             this.Load += new System.EventHandler(this.Form2_Load);
             this.Click += new System.EventHandler(this.Form2_Click);

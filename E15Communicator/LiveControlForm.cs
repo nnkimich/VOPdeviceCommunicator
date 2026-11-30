@@ -397,7 +397,7 @@ namespace E15Communicator
         private void LiveControlForm_Load(object sender, EventArgs e)
         {
             String sa = null;
-            this.Text = "Ceramicmaster E20 live control via USB serial port " + E1000CommunicatorData.port;
+            this.Text = "Ceramicmaster E15 live control via COM port " + E1000CommunicatorData.port;
             SerialPortTest.SerialPortTest.clearRxBuffer();
             while ((sa = SerialPortTest.SerialPortTest.getLineFromRS232()) != null) ;
             SerialPortTest.SerialPortTest.myPort.WriteLine("$J*");

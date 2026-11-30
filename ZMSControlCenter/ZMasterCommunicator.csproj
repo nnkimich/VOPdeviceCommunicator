@@ -37,11 +37,6 @@
     <Prefer32Bit>false</Prefer32Bit>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="SerialPortTest, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
-      <SpecificVersion>False</SpecificVersion>
-      <ExecutableExtension>.exe</ExecutableExtension>
-      <HintPath>Dependencies\SerialPortTest.exe</HintPath>
-    </Reference>
     <Reference Include="System" />
     <Reference Include="System.Core" />
     <Reference Include="System.Xml.Linq" />
@@ -201,6 +196,23 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\SerialPortTest\SerialPortTest.csproj">
+      <Project>{1985AF3E-8FEA-4DEB-A94D-F04DDD07FFE3}</Project>
+      <Name>SerialPortTest</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\E15Communicator\E15Communicator.csproj">
+      <Project>{1D49B35B-7B89-4920-8D86-DA969DAFC4DD}</Project>
+      <Name>E15Communicator</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\E3000Communicator\E3000Communicator.csproj">
+      <Project>{2CBE865C-3B06-4ADE-9228-550E46DAFBB8}</Project>
+      <Name>E3000Communicator</Name>
+      <Aliases>global,E3000External</Aliases>
+    </ProjectReference>
+    <ProjectReference Include="..\E1000Communicator\E1000Communicator.csproj">
+      <Project>{8E09BD19-4E82-482A-81A0-37A3B1932D13}</Project>
+      <Name>E1000Communicator</Name>
+    </ProjectReference>
     <WCFMetadata Include="Service References\" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />

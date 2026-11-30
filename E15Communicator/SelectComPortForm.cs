@@ -17,7 +17,7 @@ namespace E15Communicator
         public SelectComPortForm()
         {
             InitializeComponent();
-            this.Name = "E20 Communicator - Select COM Port";
+            this.Name = "E15 Communicator - Select COM Port";
             this.ComPortListBox.Items.AddRange(E1000CommunicatorData.devIn);
             
         }

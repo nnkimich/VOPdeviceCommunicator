@@ -28,6 +28,11 @@ namespace E1000Communicator
             MessageBox.Show(text);
             Environment.Exit(code);
         }
+        public bool IsTransferInProgress
+        {
+            get { return receiveThread != null && receiveThread.IsAlive; }
+        }
+
         public Form2()
         {
             InitializeComponent();

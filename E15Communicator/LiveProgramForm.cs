@@ -80,7 +80,7 @@ namespace E15Communicator
                     pictureBoxGrafic.Refresh();
                     visual();
                     textBoxCheck.Clear();
-                    textBoxCheck.AppendText("Read from E20 - OK");
+                    textBoxCheck.AppendText("Read from E15 - OK");
 
                 }
 
@@ -560,7 +560,7 @@ namespace E15Communicator
                     }
                     else
                     {
-                        textBoxCheck.AppendText("Write to E20 - OK");
+                        textBoxCheck.AppendText("Write to E15 - OK");
                     }
 
                 }

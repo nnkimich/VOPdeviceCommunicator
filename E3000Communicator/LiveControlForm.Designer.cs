@@ -98,9 +98,10 @@
             // buttonUp
             // 
             this.buttonUp.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.buttonUp.Location = new System.Drawing.Point(28, 23);
+            this.buttonUp.Location = new System.Drawing.Point(764, 392);
+            this.buttonUp.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.buttonUp.Name = "buttonUp";
-            this.buttonUp.Size = new System.Drawing.Size(140, 55);
+            this.buttonUp.Size = new System.Drawing.Size(181, 63);
             this.buttonUp.TabIndex = 0;
             this.buttonUp.Tag = "if (((buton == B_UP)||(vbuton==B_UP))&&(MAUP == NO)) goto masa_go_up;";
             this.buttonUp.Text = "UP";
@@ -110,9 +111,10 @@
             // buttonDown
             // 
             this.buttonDown.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.buttonDown.Location = new System.Drawing.Point(28, 109);
+            this.buttonDown.Location = new System.Drawing.Point(764, 477);
+            this.buttonDown.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.buttonDown.Name = "buttonDown";
-            this.buttonDown.Size = new System.Drawing.Size(140, 55);
+            this.buttonDown.Size = new System.Drawing.Size(181, 63);
             this.buttonDown.TabIndex = 1;
             this.buttonDown.Tag = "if (((buton == B_UP)||(vbuton==B_UP))&&(MAUP == NO)) goto masa_go_up;";
             this.buttonDown.Text = "DOWN";
@@ -123,9 +125,10 @@
             // 
             this.buttonStart.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
             this.buttonStart.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.buttonStart.Location = new System.Drawing.Point(193, 23);
+            this.buttonStart.Location = new System.Drawing.Point(268, 477);
+            this.buttonStart.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.buttonStart.Name = "buttonStart";
-            this.buttonStart.Size = new System.Drawing.Size(140, 55);
+            this.buttonStart.Size = new System.Drawing.Size(181, 63);
             this.buttonStart.TabIndex = 2;
             this.buttonStart.Tag = "if (((buton == B_UP)||(vbuton==B_UP))&&(MAUP == NO)) goto masa_go_up;";
             this.buttonStart.Text = "START";
@@ -136,9 +139,10 @@
             // 
             this.buttonStop.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(128)))));
             this.buttonStop.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.buttonStop.Location = new System.Drawing.Point(193, 109);
+            this.buttonStop.Location = new System.Drawing.Point(473, 477);
+            this.buttonStop.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.buttonStop.Name = "buttonStop";
-            this.buttonStop.Size = new System.Drawing.Size(140, 55);
+            this.buttonStop.Size = new System.Drawing.Size(181, 63);
             this.buttonStop.TabIndex = 3;
             this.buttonStop.Tag = "if (((buton == B_UP)||(vbuton==B_UP))&&(MAUP == NO)) goto masa_go_up;";
             this.buttonStop.Text = "STOP";
@@ -148,9 +152,10 @@
             // buttonGetData
             // 
             this.buttonGetData.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.buttonGetData.Location = new System.Drawing.Point(629, 613);
+            this.buttonGetData.Location = new System.Drawing.Point(975, 986);
+            this.buttonGetData.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.buttonGetData.Name = "buttonGetData";
-            this.buttonGetData.Size = new System.Drawing.Size(140, 55);
+            this.buttonGetData.Size = new System.Drawing.Size(179, 62);
             this.buttonGetData.TabIndex = 4;
             this.buttonGetData.Tag = "if (((buton == B_UP)||(vbuton==B_UP))&&(MAUP == NO)) goto masa_go_up;";
             this.buttonGetData.Text = "DATA";
@@ -159,145 +164,161 @@
             // 
             // textBoxLiveControl
             // 
-            this.textBoxLiveControl.Location = new System.Drawing.Point(792, 631);
+            this.textBoxLiveControl.Location = new System.Drawing.Point(1188, 986);
+            this.textBoxLiveControl.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBoxLiveControl.Multiline = true;
             this.textBoxLiveControl.Name = "textBoxLiveControl";
             this.textBoxLiveControl.ScrollBars = System.Windows.Forms.ScrollBars.Both;
-            this.textBoxLiveControl.Size = new System.Drawing.Size(551, 37);
+            this.textBoxLiveControl.Size = new System.Drawing.Size(824, 56);
             this.textBoxLiveControl.TabIndex = 5;
             // 
             // textBox1ProgramData
             // 
             this.textBox1ProgramData.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.textBox1ProgramData.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.textBox1ProgramData.Location = new System.Drawing.Point(814, 12);
+            this.textBox1ProgramData.Location = new System.Drawing.Point(1221, 19);
+            this.textBox1ProgramData.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBox1ProgramData.Multiline = true;
             this.textBox1ProgramData.Name = "textBox1ProgramData";
             this.textBox1ProgramData.ReadOnly = true;
-            this.textBox1ProgramData.Size = new System.Drawing.Size(529, 213);
+            this.textBox1ProgramData.Size = new System.Drawing.Size(792, 304);
             this.textBox1ProgramData.TabIndex = 6;
             // 
             // textBoxTemp
             // 
             this.textBoxTemp.BackColor = System.Drawing.SystemColors.MenuText;
-            this.textBoxTemp.Font = new System.Drawing.Font("Microsoft Sans Serif", 24F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.textBoxTemp.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.textBoxTemp.ForeColor = System.Drawing.Color.Yellow;
-            this.textBoxTemp.Location = new System.Drawing.Point(28, 193);
+            this.textBoxTemp.Location = new System.Drawing.Point(13, 42);
+            this.textBoxTemp.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBoxTemp.Name = "textBoxTemp";
             this.textBoxTemp.ReadOnly = true;
-            this.textBoxTemp.Size = new System.Drawing.Size(103, 53);
+            this.textBoxTemp.Size = new System.Drawing.Size(163, 67);
             this.textBoxTemp.TabIndex = 7;
             // 
             // labelTemp
             // 
             this.labelTemp.AutoSize = true;
-            this.labelTemp.Location = new System.Drawing.Point(43, 173);
+            this.labelTemp.Location = new System.Drawing.Point(47, 13);
+            this.labelTemp.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelTemp.Name = "labelTemp";
-            this.labelTemp.Size = new System.Drawing.Size(63, 17);
+            this.labelTemp.Size = new System.Drawing.Size(98, 25);
             this.labelTemp.TabIndex = 8;
             this.labelTemp.Text = "TEMP[C]";
             // 
             // labelVac
             // 
             this.labelVac.AutoSize = true;
-            this.labelVac.Location = new System.Drawing.Point(150, 175);
+            this.labelVac.Location = new System.Drawing.Point(53, 138);
+            this.labelVac.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelVac.Name = "labelVac";
-            this.labelVac.Size = new System.Drawing.Size(59, 17);
+            this.labelVac.Size = new System.Drawing.Size(92, 25);
             this.labelVac.TabIndex = 10;
             this.labelVac.Text = "VAC [%]";
             // 
             // textBoxVac
             // 
             this.textBoxVac.BackColor = System.Drawing.SystemColors.MenuText;
-            this.textBoxVac.Font = new System.Drawing.Font("Microsoft Sans Serif", 24F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.textBoxVac.Enabled = false;
+            this.textBoxVac.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.textBoxVac.ForeColor = System.Drawing.Color.Yellow;
-            this.textBoxVac.Location = new System.Drawing.Point(137, 193);
+            this.textBoxVac.Location = new System.Drawing.Point(13, 167);
+            this.textBoxVac.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBoxVac.Name = "textBoxVac";
             this.textBoxVac.ReadOnly = true;
-            this.textBoxVac.Size = new System.Drawing.Size(72, 53);
+            this.textBoxVac.Size = new System.Drawing.Size(163, 67);
             this.textBoxVac.TabIndex = 9;
             this.textBoxVac.TextChanged += new System.EventHandler(this.textBoxVac_TextChanged);
             // 
             // labelProgramTimer
             // 
             this.labelProgramTimer.AutoSize = true;
-            this.labelProgramTimer.Location = new System.Drawing.Point(334, 175);
+            this.labelProgramTimer.Location = new System.Drawing.Point(395, 15);
+            this.labelProgramTimer.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelProgramTimer.Name = "labelProgramTimer";
-            this.labelProgramTimer.Size = new System.Drawing.Size(102, 17);
+            this.labelProgramTimer.Size = new System.Drawing.Size(153, 25);
             this.labelProgramTimer.TabIndex = 12;
             this.labelProgramTimer.Text = "Program Timer";
             // 
             // textBoxProgramTimer
             // 
             this.textBoxProgramTimer.BackColor = System.Drawing.SystemColors.MenuText;
-            this.textBoxProgramTimer.Font = new System.Drawing.Font("Microsoft Sans Serif", 22.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.textBoxProgramTimer.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.textBoxProgramTimer.ForeColor = System.Drawing.Color.Yellow;
-            this.textBoxProgramTimer.Location = new System.Drawing.Point(215, 195);
+            this.textBoxProgramTimer.Location = new System.Drawing.Point(207, 45);
+            this.textBoxProgramTimer.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBoxProgramTimer.Name = "textBoxProgramTimer";
             this.textBoxProgramTimer.ReadOnly = true;
-            this.textBoxProgramTimer.Size = new System.Drawing.Size(404, 49);
+            this.textBoxProgramTimer.Size = new System.Drawing.Size(610, 67);
             this.textBoxProgramTimer.TabIndex = 11;
             // 
             // pictureBoxSensorUp
             // 
             this.pictureBoxSensorUp.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.pictureBoxSensorUp.Location = new System.Drawing.Point(617, 12);
+            this.pictureBoxSensorUp.Location = new System.Drawing.Point(926, 19);
+            this.pictureBoxSensorUp.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.pictureBoxSensorUp.Name = "pictureBoxSensorUp";
-            this.pictureBoxSensorUp.Size = new System.Drawing.Size(27, 26);
+            this.pictureBoxSensorUp.Size = new System.Drawing.Size(38, 38);
             this.pictureBoxSensorUp.TabIndex = 13;
             this.pictureBoxSensorUp.TabStop = false;
             // 
             // pictureBoxSensorDry
             // 
             this.pictureBoxSensorDry.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.pictureBoxSensorDry.Location = new System.Drawing.Point(617, 67);
+            this.pictureBoxSensorDry.Location = new System.Drawing.Point(926, 105);
+            this.pictureBoxSensorDry.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.pictureBoxSensorDry.Name = "pictureBoxSensorDry";
-            this.pictureBoxSensorDry.Size = new System.Drawing.Size(27, 26);
+            this.pictureBoxSensorDry.Size = new System.Drawing.Size(38, 38);
             this.pictureBoxSensorDry.TabIndex = 14;
             this.pictureBoxSensorDry.TabStop = false;
             // 
             // pictureBoxSensorDown
             // 
             this.pictureBoxSensorDown.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.pictureBoxSensorDown.Location = new System.Drawing.Point(617, 517);
+            this.pictureBoxSensorDown.Location = new System.Drawing.Point(926, 869);
+            this.pictureBoxSensorDown.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.pictureBoxSensorDown.Name = "pictureBoxSensorDown";
-            this.pictureBoxSensorDown.Size = new System.Drawing.Size(27, 26);
+            this.pictureBoxSensorDown.Size = new System.Drawing.Size(38, 38);
             this.pictureBoxSensorDown.TabIndex = 15;
             this.pictureBoxSensorDown.TabStop = false;
             // 
             // pictureBoxPump
             // 
             this.pictureBoxPump.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.pictureBoxPump.Location = new System.Drawing.Point(415, 12);
+            this.pictureBoxPump.Location = new System.Drawing.Point(696, 143);
+            this.pictureBoxPump.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.pictureBoxPump.Name = "pictureBoxPump";
-            this.pictureBoxPump.Size = new System.Drawing.Size(27, 26);
+            this.pictureBoxPump.Size = new System.Drawing.Size(38, 38);
             this.pictureBoxPump.TabIndex = 16;
             this.pictureBoxPump.TabStop = false;
             // 
             // pictureBoxVent
             // 
             this.pictureBoxVent.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.pictureBoxVent.Location = new System.Drawing.Point(415, 52);
+            this.pictureBoxVent.Location = new System.Drawing.Point(696, 196);
+            this.pictureBoxVent.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.pictureBoxVent.Name = "pictureBoxVent";
-            this.pictureBoxVent.Size = new System.Drawing.Size(27, 26);
+            this.pictureBoxVent.Size = new System.Drawing.Size(38, 38);
             this.pictureBoxVent.TabIndex = 17;
             this.pictureBoxVent.TabStop = false;
             // 
             // pictureBoxAutoCal
             // 
             this.pictureBoxAutoCal.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.pictureBoxAutoCal.Location = new System.Drawing.Point(414, 96);
+            this.pictureBoxAutoCal.Location = new System.Drawing.Point(1033, 62);
+            this.pictureBoxAutoCal.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.pictureBoxAutoCal.Name = "pictureBoxAutoCal";
-            this.pictureBoxAutoCal.Size = new System.Drawing.Size(27, 26);
+            this.pictureBoxAutoCal.Size = new System.Drawing.Size(38, 38);
             this.pictureBoxAutoCal.TabIndex = 18;
             this.pictureBoxAutoCal.TabStop = false;
             // 
             // labelPump
             // 
             this.labelPump.AutoSize = true;
-            this.labelPump.Location = new System.Drawing.Point(447, 21);
+            this.labelPump.Location = new System.Drawing.Point(744, 157);
+            this.labelPump.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelPump.Name = "labelPump";
-            this.labelPump.Size = new System.Drawing.Size(47, 17);
+            this.labelPump.Size = new System.Drawing.Size(73, 25);
             this.labelPump.TabIndex = 19;
             this.labelPump.Text = "PUMP";
             this.labelPump.Click += new System.EventHandler(this.labelPump_Click);
@@ -305,18 +326,20 @@
             // labelVentil
             // 
             this.labelVentil.AutoSize = true;
-            this.labelVentil.Location = new System.Drawing.Point(447, 61);
+            this.labelVentil.Location = new System.Drawing.Point(744, 210);
+            this.labelVentil.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelVentil.Name = "labelVentil";
-            this.labelVentil.Size = new System.Drawing.Size(56, 17);
+            this.labelVentil.Size = new System.Drawing.Size(85, 25);
             this.labelVentil.TabIndex = 20;
             this.labelVentil.Text = "VENTIL";
             // 
             // labelAutoCal
             // 
             this.labelAutoCal.AutoSize = true;
-            this.labelAutoCal.Location = new System.Drawing.Point(447, 101);
+            this.labelAutoCal.Location = new System.Drawing.Point(1082, 70);
+            this.labelAutoCal.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelAutoCal.Name = "labelAutoCal";
-            this.labelAutoCal.Size = new System.Drawing.Size(57, 17);
+            this.labelAutoCal.Size = new System.Drawing.Size(88, 25);
             this.labelAutoCal.TabIndex = 21;
             this.labelAutoCal.Text = "AutoCal";
             this.labelAutoCal.Click += new System.EventHandler(this.labelAutoCal_Click);
@@ -324,29 +347,32 @@
             // labelMode
             // 
             this.labelMode.AutoSize = true;
-            this.labelMode.Location = new System.Drawing.Point(87, 252);
+            this.labelMode.Location = new System.Drawing.Point(358, 255);
+            this.labelMode.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelMode.Name = "labelMode";
-            this.labelMode.Size = new System.Drawing.Size(49, 17);
+            this.labelMode.Size = new System.Drawing.Size(75, 25);
             this.labelMode.TabIndex = 23;
             this.labelMode.Text = "MODE";
             // 
             // textBoxMode
             // 
             this.textBoxMode.BackColor = System.Drawing.SystemColors.MenuText;
-            this.textBoxMode.Font = new System.Drawing.Font("Microsoft Sans Serif", 24F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.textBoxMode.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.textBoxMode.ForeColor = System.Drawing.Color.Yellow;
-            this.textBoxMode.Location = new System.Drawing.Point(28, 272);
+            this.textBoxMode.Location = new System.Drawing.Point(270, 286);
+            this.textBoxMode.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBoxMode.Name = "textBoxMode";
             this.textBoxMode.ReadOnly = true;
-            this.textBoxMode.Size = new System.Drawing.Size(235, 53);
+            this.textBoxMode.Size = new System.Drawing.Size(350, 67);
             this.textBoxMode.TabIndex = 22;
             // 
             // labelVacMode
             // 
             this.labelVacMode.AutoSize = true;
-            this.labelVacMode.Location = new System.Drawing.Point(165, 340);
+            this.labelVacMode.Location = new System.Drawing.Point(398, 138);
+            this.labelVacMode.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelVacMode.Name = "labelVacMode";
-            this.labelVacMode.Size = new System.Drawing.Size(98, 17);
+            this.labelVacMode.Size = new System.Drawing.Size(150, 25);
             this.labelVacMode.TabIndex = 25;
             this.labelVacMode.Text = "Vacuum Mode";
             this.labelVacMode.Click += new System.EventHandler(this.labelVacMode_Click);
@@ -354,50 +380,55 @@
             // textBoxVacuumMode
             // 
             this.textBoxVacuumMode.BackColor = System.Drawing.SystemColors.MenuText;
-            this.textBoxVacuumMode.Font = new System.Drawing.Font("Microsoft Sans Serif", 24F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.textBoxVacuumMode.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.textBoxVacuumMode.ForeColor = System.Drawing.Color.Yellow;
-            this.textBoxVacuumMode.Location = new System.Drawing.Point(28, 360);
+            this.textBoxVacuumMode.Location = new System.Drawing.Point(207, 167);
+            this.textBoxVacuumMode.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBoxVacuumMode.Name = "textBoxVacuumMode";
             this.textBoxVacuumMode.ReadOnly = true;
-            this.textBoxVacuumMode.Size = new System.Drawing.Size(408, 53);
+            this.textBoxVacuumMode.Size = new System.Drawing.Size(462, 67);
             this.textBoxVacuumMode.TabIndex = 24;
             // 
             // labelPostion
             // 
             this.labelPostion.AutoSize = true;
-            this.labelPostion.Location = new System.Drawing.Point(535, 340);
+            this.labelPostion.Location = new System.Drawing.Point(672, 255);
+            this.labelPostion.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelPostion.Name = "labelPostion";
             this.labelPostion.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
-            this.labelPostion.Size = new System.Drawing.Size(73, 17);
+            this.labelPostion.Size = new System.Drawing.Size(110, 25);
             this.labelPostion.TabIndex = 27;
             this.labelPostion.Text = "POSITION";
             // 
             // textBoxPosition
             // 
             this.textBoxPosition.BackColor = System.Drawing.SystemColors.MenuText;
-            this.textBoxPosition.Font = new System.Drawing.Font("Microsoft Sans Serif", 24F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.textBoxPosition.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.textBoxPosition.ForeColor = System.Drawing.Color.Yellow;
-            this.textBoxPosition.Location = new System.Drawing.Point(520, 360);
+            this.textBoxPosition.Location = new System.Drawing.Point(650, 286);
+            this.textBoxPosition.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBoxPosition.Name = "textBoxPosition";
             this.textBoxPosition.ReadOnly = true;
-            this.textBoxPosition.Size = new System.Drawing.Size(103, 53);
+            this.textBoxPosition.Size = new System.Drawing.Size(167, 67);
             this.textBoxPosition.TabIndex = 26;
             // 
             // labelReady
             // 
             this.labelReady.AutoSize = true;
-            this.labelReady.Location = new System.Drawing.Point(447, 147);
+            this.labelReady.Location = new System.Drawing.Point(126, 499);
+            this.labelReady.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelReady.Name = "labelReady";
-            this.labelReady.Size = new System.Drawing.Size(49, 17);
+            this.labelReady.Size = new System.Drawing.Size(74, 25);
             this.labelReady.TabIndex = 29;
             this.labelReady.Text = "Ready";
             // 
             // pictureBoxReady
             // 
             this.pictureBoxReady.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.pictureBoxReady.Location = new System.Drawing.Point(414, 138);
+            this.pictureBoxReady.Location = new System.Drawing.Point(208, 492);
+            this.pictureBoxReady.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.pictureBoxReady.Name = "pictureBoxReady";
-            this.pictureBoxReady.Size = new System.Drawing.Size(27, 26);
+            this.pictureBoxReady.Size = new System.Drawing.Size(38, 38);
             this.pictureBoxReady.TabIndex = 28;
             this.pictureBoxReady.TabStop = false;
             this.pictureBoxReady.Click += new System.EventHandler(this.pictureBoxReady_Click);
@@ -406,9 +437,10 @@
             // 
             this.pictureBoxPosition.BackColor = System.Drawing.SystemColors.ActiveBorder;
             this.pictureBoxPosition.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pictureBoxPosition.Location = new System.Drawing.Point(650, 12);
+            this.pictureBoxPosition.Location = new System.Drawing.Point(975, 19);
+            this.pictureBoxPosition.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.pictureBoxPosition.Name = "pictureBoxPosition";
-            this.pictureBoxPosition.Size = new System.Drawing.Size(24, 531);
+            this.pictureBoxPosition.Size = new System.Drawing.Size(35, 912);
             this.pictureBoxPosition.TabIndex = 30;
             this.pictureBoxPosition.TabStop = false;
             this.pictureBoxPosition.Paint += new System.Windows.Forms.PaintEventHandler(this.pictureBoxPosition_Paint);
@@ -416,30 +448,33 @@
             // labelModeTimer
             // 
             this.labelModeTimer.AutoSize = true;
-            this.labelModeTimer.Location = new System.Drawing.Point(310, 252);
+            this.labelModeTimer.Location = new System.Drawing.Point(49, 255);
+            this.labelModeTimer.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelModeTimer.Name = "labelModeTimer";
-            this.labelModeTimer.Size = new System.Drawing.Size(99, 17);
+            this.labelModeTimer.Size = new System.Drawing.Size(152, 25);
             this.labelModeTimer.TabIndex = 32;
             this.labelModeTimer.Text = "MODE  TIMER";
             // 
             // textBoxModeTimer
             // 
             this.textBoxModeTimer.BackColor = System.Drawing.SystemColors.MenuText;
-            this.textBoxModeTimer.Font = new System.Drawing.Font("Microsoft Sans Serif", 24F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.textBoxModeTimer.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.textBoxModeTimer.ForeColor = System.Drawing.Color.Yellow;
-            this.textBoxModeTimer.Location = new System.Drawing.Point(286, 272);
+            this.textBoxModeTimer.Location = new System.Drawing.Point(13, 286);
+            this.textBoxModeTimer.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBoxModeTimer.Name = "textBoxModeTimer";
             this.textBoxModeTimer.ReadOnly = true;
-            this.textBoxModeTimer.Size = new System.Drawing.Size(150, 53);
+            this.textBoxModeTimer.Size = new System.Drawing.Size(223, 67);
             this.textBoxModeTimer.TabIndex = 31;
             // 
             // pictureBoxGrafic
             // 
             this.pictureBoxGrafic.BackColor = System.Drawing.Color.OldLace;
             this.pictureBoxGrafic.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.pictureBoxGrafic.Location = new System.Drawing.Point(691, 195);
+            this.pictureBoxGrafic.Location = new System.Drawing.Point(1018, 333);
+            this.pictureBoxGrafic.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.pictureBoxGrafic.Name = "pictureBoxGrafic";
-            this.pictureBoxGrafic.Size = new System.Drawing.Size(661, 385);
+            this.pictureBoxGrafic.Size = new System.Drawing.Size(995, 599);
             this.pictureBoxGrafic.TabIndex = 33;
             this.pictureBoxGrafic.TabStop = false;
             this.pictureBoxGrafic.Paint += new System.Windows.Forms.PaintEventHandler(this.pictureBoxGrafic_Paint);
@@ -448,17 +483,19 @@
             // 
             this.textBoxProgramNumber.BackColor = System.Drawing.Color.Gainsboro;
             this.textBoxProgramNumber.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.textBoxProgramNumber.Location = new System.Drawing.Point(681, 88);
+            this.textBoxProgramNumber.Location = new System.Drawing.Point(1018, 197);
+            this.textBoxProgramNumber.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBoxProgramNumber.Name = "textBoxProgramNumber";
-            this.textBoxProgramNumber.Size = new System.Drawing.Size(127, 34);
+            this.textBoxProgramNumber.Size = new System.Drawing.Size(188, 49);
             this.textBoxProgramNumber.TabIndex = 34;
             // 
             // butonProgramSet
             // 
             this.butonProgramSet.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.butonProgramSet.Location = new System.Drawing.Point(737, 128);
+            this.butonProgramSet.Location = new System.Drawing.Point(1056, 256);
+            this.butonProgramSet.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.butonProgramSet.Name = "butonProgramSet";
-            this.butonProgramSet.Size = new System.Drawing.Size(65, 34);
+            this.butonProgramSet.Size = new System.Drawing.Size(98, 53);
             this.butonProgramSet.TabIndex = 35;
             this.butonProgramSet.Text = "SET";
             this.butonProgramSet.UseVisualStyleBackColor = true;
@@ -467,18 +504,20 @@
             // labelProgramSet
             // 
             this.labelProgramSet.AutoSize = true;
-            this.labelProgramSet.Location = new System.Drawing.Point(715, 67);
+            this.labelProgramSet.Location = new System.Drawing.Point(1055, 167);
+            this.labelProgramSet.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelProgramSet.Name = "labelProgramSet";
-            this.labelProgramSet.Size = new System.Drawing.Size(66, 17);
+            this.labelProgramSet.Size = new System.Drawing.Size(99, 25);
             this.labelProgramSet.TabIndex = 36;
             this.labelProgramSet.Text = "Program ";
             // 
             // pictureBoxRunBar
             // 
             this.pictureBoxRunBar.BackColor = System.Drawing.SystemColors.ControlDark;
-            this.pictureBoxRunBar.Location = new System.Drawing.Point(691, 599);
+            this.pictureBoxRunBar.Location = new System.Drawing.Point(1022, 942);
+            this.pictureBoxRunBar.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.pictureBoxRunBar.Name = "pictureBoxRunBar";
-            this.pictureBoxRunBar.Size = new System.Drawing.Size(660, 22);
+            this.pictureBoxRunBar.Size = new System.Drawing.Size(990, 34);
             this.pictureBoxRunBar.TabIndex = 37;
             this.pictureBoxRunBar.TabStop = false;
             this.pictureBoxRunBar.Paint += new System.Windows.Forms.PaintEventHandler(this.pictureBoxRunBar_Paint);
@@ -486,20 +525,22 @@
             // richTextBoxParam
             // 
             this.richTextBoxParam.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.richTextBoxParam.Location = new System.Drawing.Point(28, 419);
+            this.richTextBoxParam.Location = new System.Drawing.Point(13, 585);
+            this.richTextBoxParam.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.richTextBoxParam.Name = "richTextBoxParam";
-            this.richTextBoxParam.Size = new System.Drawing.Size(583, 238);
+            this.richTextBoxParam.Size = new System.Drawing.Size(879, 463);
             this.richTextBoxParam.TabIndex = 38;
             this.richTextBoxParam.Text = "";
             // 
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.BackColor = System.Drawing.SystemColors.Control;
+            this.label1.BackColor = System.Drawing.SystemColors.ActiveCaption;
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.label1.Location = new System.Drawing.Point(188, 428);
+            this.label1.Location = new System.Drawing.Point(264, 545);
+            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(243, 25);
+            this.label1.Size = new System.Drawing.Size(390, 37);
             this.label1.TabIndex = 39;
             this.label1.Text = "GRAPHICS COLOR INFO";
             // 
@@ -507,9 +548,10 @@
             // 
             this.labelPredry.AutoSize = true;
             this.labelPredry.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.labelPredry.Location = new System.Drawing.Point(43, 455);
+            this.labelPredry.Location = new System.Drawing.Point(30, 628);
+            this.labelPredry.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelPredry.Name = "labelPredry";
-            this.labelPredry.Size = new System.Drawing.Size(59, 20);
+            this.labelPredry.Size = new System.Drawing.Size(98, 32);
             this.labelPredry.TabIndex = 40;
             this.labelPredry.Text = "label2";
             // 
@@ -517,9 +559,10 @@
             // 
             this.labelDry.AutoSize = true;
             this.labelDry.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.labelDry.Location = new System.Drawing.Point(43, 480);
+            this.labelDry.Location = new System.Drawing.Point(30, 681);
+            this.labelDry.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelDry.Name = "labelDry";
-            this.labelDry.Size = new System.Drawing.Size(59, 20);
+            this.labelDry.Size = new System.Drawing.Size(98, 32);
             this.labelDry.TabIndex = 41;
             this.labelDry.Text = "label2";
             // 
@@ -527,9 +570,10 @@
             // 
             this.labelRising.AutoSize = true;
             this.labelRising.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.labelRising.Location = new System.Drawing.Point(43, 507);
+            this.labelRising.Location = new System.Drawing.Point(30, 734);
+            this.labelRising.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelRising.Name = "labelRising";
-            this.labelRising.Size = new System.Drawing.Size(59, 20);
+            this.labelRising.Size = new System.Drawing.Size(98, 32);
             this.labelRising.TabIndex = 42;
             this.labelRising.Text = "label2";
             // 
@@ -537,9 +581,10 @@
             // 
             this.labelFiring.AutoSize = true;
             this.labelFiring.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.labelFiring.Location = new System.Drawing.Point(44, 534);
+            this.labelFiring.Location = new System.Drawing.Point(30, 787);
+            this.labelFiring.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelFiring.Name = "labelFiring";
-            this.labelFiring.Size = new System.Drawing.Size(59, 20);
+            this.labelFiring.Size = new System.Drawing.Size(98, 32);
             this.labelFiring.TabIndex = 43;
             this.labelFiring.Text = "label2";
             // 
@@ -547,9 +592,10 @@
             // 
             this.labelCool1.AutoSize = true;
             this.labelCool1.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.labelCool1.Location = new System.Drawing.Point(44, 560);
+            this.labelCool1.Location = new System.Drawing.Point(30, 840);
+            this.labelCool1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelCool1.Name = "labelCool1";
-            this.labelCool1.Size = new System.Drawing.Size(59, 20);
+            this.labelCool1.Size = new System.Drawing.Size(98, 32);
             this.labelCool1.TabIndex = 44;
             this.labelCool1.Text = "label2";
             // 
@@ -557,9 +603,10 @@
             // 
             this.labelOpen.AutoSize = true;
             this.labelOpen.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.labelOpen.Location = new System.Drawing.Point(44, 584);
+            this.labelOpen.Location = new System.Drawing.Point(30, 893);
+            this.labelOpen.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelOpen.Name = "labelOpen";
-            this.labelOpen.Size = new System.Drawing.Size(59, 20);
+            this.labelOpen.Size = new System.Drawing.Size(98, 32);
             this.labelOpen.TabIndex = 45;
             this.labelOpen.Text = "label2";
             // 
@@ -567,9 +614,10 @@
             // 
             this.labelVacStart.AutoSize = true;
             this.labelVacStart.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.labelVacStart.Location = new System.Drawing.Point(46, 608);
+            this.labelVacStart.Location = new System.Drawing.Point(30, 946);
+            this.labelVacStart.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelVacStart.Name = "labelVacStart";
-            this.labelVacStart.Size = new System.Drawing.Size(59, 20);
+            this.labelVacStart.Size = new System.Drawing.Size(98, 32);
             this.labelVacStart.TabIndex = 46;
             this.labelVacStart.Text = "label2";
             // 
@@ -577,18 +625,19 @@
             // 
             this.labelVacStop.AutoSize = true;
             this.labelVacStop.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.labelVacStop.Location = new System.Drawing.Point(47, 631);
+            this.labelVacStop.Location = new System.Drawing.Point(30, 999);
+            this.labelVacStop.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelVacStop.Name = "labelVacStop";
-            this.labelVacStop.Size = new System.Drawing.Size(59, 20);
+            this.labelVacStop.Size = new System.Drawing.Size(98, 32);
             this.labelVacStop.TabIndex = 47;
             this.labelVacStop.Text = "label3";
             // 
             // LiveControlForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.ActiveCaption;
-            this.ClientSize = new System.Drawing.Size(1355, 680);
+            this.ClientSize = new System.Drawing.Size(2032, 1062);
             this.Controls.Add(this.labelVacStop);
             this.Controls.Add(this.labelVacStart);
             this.Controls.Add(this.labelOpen);
@@ -637,6 +686,7 @@
             this.Controls.Add(this.buttonStart);
             this.Controls.Add(this.buttonDown);
             this.Controls.Add(this.buttonUp);
+            this.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.Name = "LiveControlForm";
             this.Text = "LiveControlForm";
             this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.LiveControlForm_FormClosed);

@@ -69,9 +69,10 @@
             // buttonRead
             // 
             this.buttonRead.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.buttonRead.Location = new System.Drawing.Point(1072, 26);
+            this.buttonRead.Location = new System.Drawing.Point(1599, 327);
+            this.buttonRead.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.buttonRead.Name = "buttonRead";
-            this.buttonRead.Size = new System.Drawing.Size(84, 34);
+            this.buttonRead.Size = new System.Drawing.Size(126, 53);
             this.buttonRead.TabIndex = 0;
             this.buttonRead.Text = "READ";
             this.buttonRead.UseVisualStyleBackColor = true;
@@ -79,48 +80,55 @@
             // 
             // textBoxProgNumber
             // 
+            this.textBoxProgNumber.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.textBoxProgNumber.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.textBoxProgNumber.Location = new System.Drawing.Point(907, 30);
+            this.textBoxProgNumber.Location = new System.Drawing.Point(1604, 41);
+            this.textBoxProgNumber.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBoxProgNumber.Name = "textBoxProgNumber";
-            this.textBoxProgNumber.Size = new System.Drawing.Size(146, 34);
+            this.textBoxProgNumber.Size = new System.Drawing.Size(121, 49);
             this.textBoxProgNumber.TabIndex = 1;
             // 
             // labelProgNumber
             // 
             this.labelProgNumber.AutoSize = true;
             this.labelProgNumber.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.labelProgNumber.Location = new System.Drawing.Point(925, 9);
+            this.labelProgNumber.Location = new System.Drawing.Point(1590, 8);
+            this.labelProgNumber.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelProgNumber.Name = "labelProgNumber";
-            this.labelProgNumber.Size = new System.Drawing.Size(98, 17);
+            this.labelProgNumber.Size = new System.Drawing.Size(142, 25);
             this.labelProgNumber.TabIndex = 2;
             this.labelProgNumber.Text = "ProgNumber";
             // 
             // pictureBoxGrafic
             // 
-            this.pictureBoxGrafic.BackColor = System.Drawing.Color.OldLace;
+            this.pictureBoxGrafic.BackColor = System.Drawing.Color.Azure;
             this.pictureBoxGrafic.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.pictureBoxGrafic.Location = new System.Drawing.Point(1, 9);
+            this.pictureBoxGrafic.Location = new System.Drawing.Point(9, 14);
+            this.pictureBoxGrafic.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.pictureBoxGrafic.Name = "pictureBoxGrafic";
-            this.pictureBoxGrafic.Size = new System.Drawing.Size(614, 371);
+            this.pictureBoxGrafic.Size = new System.Drawing.Size(984, 577);
             this.pictureBoxGrafic.TabIndex = 3;
             this.pictureBoxGrafic.TabStop = false;
             this.pictureBoxGrafic.Paint += new System.Windows.Forms.PaintEventHandler(this.pictureBoxGrafic_Paint);
             // 
             // textBoxProgName
             // 
+            this.textBoxProgName.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.textBoxProgName.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.textBoxProgName.Location = new System.Drawing.Point(759, 30);
+            this.textBoxProgName.Location = new System.Drawing.Point(1266, 41);
+            this.textBoxProgName.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBoxProgName.Name = "textBoxProgName";
-            this.textBoxProgName.Size = new System.Drawing.Size(142, 34);
+            this.textBoxProgName.Size = new System.Drawing.Size(307, 49);
             this.textBoxProgName.TabIndex = 4;
             // 
             // labelProgName
             // 
             this.labelProgName.AutoSize = true;
             this.labelProgName.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.labelProgName.Location = new System.Drawing.Point(780, 9);
+            this.labelProgName.Location = new System.Drawing.Point(1357, 8);
+            this.labelProgName.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelProgName.Name = "labelProgName";
-            this.labelProgName.Size = new System.Drawing.Size(83, 17);
+            this.labelProgName.Size = new System.Drawing.Size(121, 25);
             this.labelProgName.TabIndex = 5;
             this.labelProgName.Text = "ProgName";
             // 
@@ -128,56 +136,67 @@
             // 
             this.labelDryTemp.AutoSize = true;
             this.labelDryTemp.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.labelDryTemp.Location = new System.Drawing.Point(659, 78);
+            this.labelDryTemp.ForeColor = System.Drawing.Color.DarkOrange;
+            this.labelDryTemp.Location = new System.Drawing.Point(1073, 106);
+            this.labelDryTemp.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelDryTemp.Name = "labelDryTemp";
-            this.labelDryTemp.Size = new System.Drawing.Size(73, 17);
+            this.labelDryTemp.Size = new System.Drawing.Size(106, 25);
             this.labelDryTemp.TabIndex = 7;
             this.labelDryTemp.Text = "DryTemp";
             // 
             // textBoxDryTemp
             // 
+            this.textBoxDryTemp.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.textBoxDryTemp.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.textBoxDryTemp.Location = new System.Drawing.Point(646, 98);
+            this.textBoxDryTemp.Location = new System.Drawing.Point(1018, 135);
+            this.textBoxDryTemp.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBoxDryTemp.Name = "textBoxDryTemp";
-            this.textBoxDryTemp.Size = new System.Drawing.Size(113, 34);
+            this.textBoxDryTemp.Size = new System.Drawing.Size(211, 49);
             this.textBoxDryTemp.TabIndex = 6;
             // 
             // label1
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.label1.ForeColor = System.Drawing.Color.Gray;
-            this.label1.Location = new System.Drawing.Point(822, 78);
+            this.label1.ForeColor = System.Drawing.Color.DarkOrange;
+            this.label1.Location = new System.Drawing.Point(1291, 106);
+            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(93, 17);
+            this.label1.Size = new System.Drawing.Size(135, 25);
             this.label1.TabIndex = 9;
             this.label1.Text = "PreDryTime";
             // 
             // textBoxPreDryTime
             // 
+            this.textBoxPreDryTime.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.textBoxPreDryTime.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.textBoxPreDryTime.ForeColor = System.Drawing.Color.Gray;
-            this.textBoxPreDryTime.Location = new System.Drawing.Point(809, 98);
+            this.textBoxPreDryTime.Location = new System.Drawing.Point(1266, 135);
+            this.textBoxPreDryTime.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBoxPreDryTime.Name = "textBoxPreDryTime";
-            this.textBoxPreDryTime.Size = new System.Drawing.Size(113, 34);
+            this.textBoxPreDryTime.Size = new System.Drawing.Size(211, 49);
             this.textBoxPreDryTime.TabIndex = 8;
             // 
             // labelDryTime
             // 
             this.labelDryTime.AutoSize = true;
             this.labelDryTime.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.labelDryTime.Location = new System.Drawing.Point(966, 78);
+            this.labelDryTime.ForeColor = System.Drawing.Color.DarkOrange;
+            this.labelDryTime.Location = new System.Drawing.Point(1556, 106);
+            this.labelDryTime.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelDryTime.Name = "labelDryTime";
-            this.labelDryTime.Size = new System.Drawing.Size(68, 17);
+            this.labelDryTime.Size = new System.Drawing.Size(99, 25);
             this.labelDryTime.TabIndex = 11;
             this.labelDryTime.Text = "DryTime";
             // 
             // textBoxDryTime
             // 
+            this.textBoxDryTime.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.textBoxDryTime.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.textBoxDryTime.Location = new System.Drawing.Point(953, 98);
+            this.textBoxDryTime.Location = new System.Drawing.Point(1514, 137);
+            this.textBoxDryTime.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBoxDryTime.Name = "textBoxDryTime";
-            this.textBoxDryTime.Size = new System.Drawing.Size(113, 34);
+            this.textBoxDryTime.Size = new System.Drawing.Size(211, 49);
             this.textBoxDryTime.TabIndex = 10;
             // 
             // labelFireTime
@@ -185,19 +204,23 @@
             this.labelFireTime.AutoSize = true;
             this.labelFireTime.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.labelFireTime.ForeColor = System.Drawing.Color.Red;
-            this.labelFireTime.Location = new System.Drawing.Point(966, 161);
+            this.labelFireTime.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.labelFireTime.Location = new System.Drawing.Point(1556, 203);
+            this.labelFireTime.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelFireTime.Name = "labelFireTime";
-            this.labelFireTime.Size = new System.Drawing.Size(71, 17);
+            this.labelFireTime.Size = new System.Drawing.Size(104, 25);
             this.labelFireTime.TabIndex = 17;
             this.labelFireTime.Text = "FireTime";
             // 
             // textBoxFireTime
             // 
+            this.textBoxFireTime.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.textBoxFireTime.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.textBoxFireTime.ForeColor = System.Drawing.Color.Red;
-            this.textBoxFireTime.Location = new System.Drawing.Point(953, 181);
+            this.textBoxFireTime.Location = new System.Drawing.Point(1514, 233);
+            this.textBoxFireTime.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBoxFireTime.Name = "textBoxFireTime";
-            this.textBoxFireTime.Size = new System.Drawing.Size(113, 34);
+            this.textBoxFireTime.Size = new System.Drawing.Size(211, 49);
             this.textBoxFireTime.TabIndex = 16;
             // 
             // labelFireTemp
@@ -205,19 +228,23 @@
             this.labelFireTemp.AutoSize = true;
             this.labelFireTemp.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.labelFireTemp.ForeColor = System.Drawing.Color.Red;
-            this.labelFireTemp.Location = new System.Drawing.Point(822, 161);
+            this.labelFireTemp.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.labelFireTemp.Location = new System.Drawing.Point(1315, 202);
+            this.labelFireTemp.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelFireTemp.Name = "labelFireTemp";
-            this.labelFireTemp.Size = new System.Drawing.Size(76, 17);
+            this.labelFireTemp.Size = new System.Drawing.Size(111, 25);
             this.labelFireTemp.TabIndex = 15;
             this.labelFireTemp.Text = "FireTemp";
             // 
             // textBoxFireTemp
             // 
+            this.textBoxFireTemp.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.textBoxFireTemp.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.textBoxFireTemp.ForeColor = System.Drawing.Color.Red;
-            this.textBoxFireTemp.Location = new System.Drawing.Point(809, 181);
+            this.textBoxFireTemp.Location = new System.Drawing.Point(1266, 229);
+            this.textBoxFireTemp.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBoxFireTemp.Name = "textBoxFireTemp";
-            this.textBoxFireTemp.Size = new System.Drawing.Size(113, 34);
+            this.textBoxFireTemp.Size = new System.Drawing.Size(211, 49);
             this.textBoxFireTemp.TabIndex = 14;
             // 
             // labelRiseRate
@@ -225,59 +252,69 @@
             this.labelRiseRate.AutoSize = true;
             this.labelRiseRate.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.labelRiseRate.ForeColor = System.Drawing.Color.Orange;
-            this.labelRiseRate.Location = new System.Drawing.Point(659, 161);
+            this.labelRiseRate.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.labelRiseRate.Location = new System.Drawing.Point(1071, 203);
+            this.labelRiseRate.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelRiseRate.Name = "labelRiseRate";
-            this.labelRiseRate.Size = new System.Drawing.Size(74, 17);
+            this.labelRiseRate.Size = new System.Drawing.Size(108, 25);
             this.labelRiseRate.TabIndex = 13;
             this.labelRiseRate.Text = "RiseRate";
             // 
             // textBoxRiseRate
             // 
+            this.textBoxRiseRate.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.textBoxRiseRate.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.textBoxRiseRate.ForeColor = System.Drawing.Color.Orange;
-            this.textBoxRiseRate.Location = new System.Drawing.Point(646, 181);
+            this.textBoxRiseRate.Location = new System.Drawing.Point(1018, 229);
+            this.textBoxRiseRate.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBoxRiseRate.Name = "textBoxRiseRate";
-            this.textBoxRiseRate.Size = new System.Drawing.Size(113, 34);
+            this.textBoxRiseRate.Size = new System.Drawing.Size(211, 49);
             this.textBoxRiseRate.TabIndex = 12;
             // 
             // labelOpenTime
             // 
             this.labelOpenTime.AutoSize = true;
             this.labelOpenTime.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.labelOpenTime.ForeColor = System.Drawing.Color.Green;
-            this.labelOpenTime.Location = new System.Drawing.Point(822, 243);
+            this.labelOpenTime.ForeColor = System.Drawing.Color.DarkGreen;
+            this.labelOpenTime.Location = new System.Drawing.Point(1307, 293);
+            this.labelOpenTime.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelOpenTime.Name = "labelOpenTime";
-            this.labelOpenTime.Size = new System.Drawing.Size(82, 17);
+            this.labelOpenTime.Size = new System.Drawing.Size(119, 25);
             this.labelOpenTime.TabIndex = 21;
             this.labelOpenTime.Text = "OpenTime";
             // 
             // textBoxOpenTime
             // 
+            this.textBoxOpenTime.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.textBoxOpenTime.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.textBoxOpenTime.ForeColor = System.Drawing.Color.Green;
-            this.textBoxOpenTime.Location = new System.Drawing.Point(809, 263);
+            this.textBoxOpenTime.Location = new System.Drawing.Point(1267, 323);
+            this.textBoxOpenTime.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBoxOpenTime.Name = "textBoxOpenTime";
-            this.textBoxOpenTime.Size = new System.Drawing.Size(113, 34);
+            this.textBoxOpenTime.Size = new System.Drawing.Size(211, 49);
             this.textBoxOpenTime.TabIndex = 20;
             // 
             // labelCoolTime
             // 
             this.labelCoolTime.AutoSize = true;
             this.labelCoolTime.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.labelCoolTime.ForeColor = System.Drawing.Color.LightGreen;
-            this.labelCoolTime.Location = new System.Drawing.Point(659, 243);
+            this.labelCoolTime.ForeColor = System.Drawing.Color.DarkGreen;
+            this.labelCoolTime.Location = new System.Drawing.Point(1068, 293);
+            this.labelCoolTime.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelCoolTime.Name = "labelCoolTime";
-            this.labelCoolTime.Size = new System.Drawing.Size(75, 17);
+            this.labelCoolTime.Size = new System.Drawing.Size(111, 25);
             this.labelCoolTime.TabIndex = 19;
             this.labelCoolTime.Text = "CoolTime";
             // 
             // textBoxCoolTime
             // 
+            this.textBoxCoolTime.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.textBoxCoolTime.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.textBoxCoolTime.ForeColor = System.Drawing.Color.LightGreen;
-            this.textBoxCoolTime.Location = new System.Drawing.Point(646, 263);
+            this.textBoxCoolTime.Location = new System.Drawing.Point(1018, 323);
+            this.textBoxCoolTime.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBoxCoolTime.Name = "textBoxCoolTime";
-            this.textBoxCoolTime.Size = new System.Drawing.Size(113, 34);
+            this.textBoxCoolTime.Size = new System.Drawing.Size(211, 49);
             this.textBoxCoolTime.TabIndex = 18;
             // 
             // labelvacRunTime
@@ -285,19 +322,22 @@
             this.labelvacRunTime.AutoSize = true;
             this.labelvacRunTime.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.labelvacRunTime.ForeColor = System.Drawing.Color.Blue;
-            this.labelvacRunTime.Location = new System.Drawing.Point(1053, 334);
+            this.labelvacRunTime.Location = new System.Drawing.Point(1046, 481);
+            this.labelvacRunTime.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelvacRunTime.Name = "labelvacRunTime";
-            this.labelvacRunTime.Size = new System.Drawing.Size(99, 17);
+            this.labelvacRunTime.Size = new System.Drawing.Size(145, 25);
             this.labelvacRunTime.TabIndex = 25;
             this.labelvacRunTime.Text = "VacRunTime";
             // 
             // textBoxVacRunTime
             // 
+            this.textBoxVacRunTime.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.textBoxVacRunTime.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.textBoxVacRunTime.ForeColor = System.Drawing.Color.Blue;
-            this.textBoxVacRunTime.Location = new System.Drawing.Point(1040, 354);
+            this.textBoxVacRunTime.Location = new System.Drawing.Point(1019, 511);
+            this.textBoxVacRunTime.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBoxVacRunTime.Name = "textBoxVacRunTime";
-            this.textBoxVacRunTime.Size = new System.Drawing.Size(113, 34);
+            this.textBoxVacRunTime.Size = new System.Drawing.Size(211, 49);
             this.textBoxVacRunTime.TabIndex = 24;
             // 
             // labelVacRunTemp
@@ -305,19 +345,22 @@
             this.labelVacRunTemp.AutoSize = true;
             this.labelVacRunTemp.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.labelVacRunTemp.ForeColor = System.Drawing.Color.Blue;
-            this.labelVacRunTemp.Location = new System.Drawing.Point(904, 334);
+            this.labelVacRunTemp.Location = new System.Drawing.Point(1039, 388);
+            this.labelVacRunTemp.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelVacRunTemp.Name = "labelVacRunTemp";
-            this.labelVacRunTemp.Size = new System.Drawing.Size(104, 17);
+            this.labelVacRunTemp.Size = new System.Drawing.Size(152, 25);
             this.labelVacRunTemp.TabIndex = 23;
             this.labelVacRunTemp.Text = "VacRunTemp";
             // 
             // textBoxVacRunTemp
             // 
+            this.textBoxVacRunTemp.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.textBoxVacRunTemp.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.textBoxVacRunTemp.ForeColor = System.Drawing.Color.Blue;
-            this.textBoxVacRunTemp.Location = new System.Drawing.Point(907, 354);
+            this.textBoxVacRunTemp.Location = new System.Drawing.Point(1018, 417);
+            this.textBoxVacRunTemp.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBoxVacRunTemp.Name = "textBoxVacRunTemp";
-            this.textBoxVacRunTemp.Size = new System.Drawing.Size(113, 34);
+            this.textBoxVacRunTemp.Size = new System.Drawing.Size(211, 49);
             this.textBoxVacRunTemp.TabIndex = 22;
             // 
             // labelVacStopTime
@@ -325,19 +368,22 @@
             this.labelVacStopTime.AutoSize = true;
             this.labelVacStopTime.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.labelVacStopTime.ForeColor = System.Drawing.Color.Blue;
-            this.labelVacStopTime.Location = new System.Drawing.Point(1053, 411);
+            this.labelVacStopTime.Location = new System.Drawing.Point(1291, 483);
+            this.labelVacStopTime.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelVacStopTime.Name = "labelVacStopTime";
-            this.labelVacStopTime.Size = new System.Drawing.Size(103, 17);
+            this.labelVacStopTime.Size = new System.Drawing.Size(151, 25);
             this.labelVacStopTime.TabIndex = 29;
             this.labelVacStopTime.Text = "VacStopTime";
             // 
             // textBoxVacStopTime
             // 
+            this.textBoxVacStopTime.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.textBoxVacStopTime.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.textBoxVacStopTime.ForeColor = System.Drawing.Color.Blue;
-            this.textBoxVacStopTime.Location = new System.Drawing.Point(1040, 431);
+            this.textBoxVacStopTime.Location = new System.Drawing.Point(1268, 511);
+            this.textBoxVacStopTime.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBoxVacStopTime.Name = "textBoxVacStopTime";
-            this.textBoxVacStopTime.Size = new System.Drawing.Size(113, 34);
+            this.textBoxVacStopTime.Size = new System.Drawing.Size(211, 49);
             this.textBoxVacStopTime.TabIndex = 28;
             // 
             // labelVacStopTemp
@@ -345,28 +391,32 @@
             this.labelVacStopTemp.AutoSize = true;
             this.labelVacStopTemp.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.labelVacStopTemp.ForeColor = System.Drawing.Color.Blue;
-            this.labelVacStopTemp.Location = new System.Drawing.Point(904, 411);
+            this.labelVacStopTemp.Location = new System.Drawing.Point(1284, 388);
+            this.labelVacStopTemp.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelVacStopTemp.Name = "labelVacStopTemp";
-            this.labelVacStopTemp.Size = new System.Drawing.Size(108, 17);
+            this.labelVacStopTemp.Size = new System.Drawing.Size(158, 25);
             this.labelVacStopTemp.TabIndex = 27;
             this.labelVacStopTemp.Text = "VacStopTemp";
             // 
             // textBoxVacStopTemp
             // 
+            this.textBoxVacStopTemp.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.textBoxVacStopTemp.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.textBoxVacStopTemp.ForeColor = System.Drawing.Color.Blue;
-            this.textBoxVacStopTemp.Location = new System.Drawing.Point(907, 431);
+            this.textBoxVacStopTemp.Location = new System.Drawing.Point(1267, 417);
+            this.textBoxVacStopTemp.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBoxVacStopTemp.Name = "textBoxVacStopTemp";
-            this.textBoxVacStopTemp.Size = new System.Drawing.Size(113, 34);
+            this.textBoxVacStopTemp.Size = new System.Drawing.Size(211, 49);
             this.textBoxVacStopTemp.TabIndex = 26;
             // 
             // buttonCheck
             // 
             this.buttonCheck.BackColor = System.Drawing.Color.NavajoWhite;
             this.buttonCheck.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.buttonCheck.Location = new System.Drawing.Point(1035, 263);
+            this.buttonCheck.Location = new System.Drawing.Point(1599, 417);
+            this.buttonCheck.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.buttonCheck.Name = "buttonCheck";
-            this.buttonCheck.Size = new System.Drawing.Size(84, 34);
+            this.buttonCheck.Size = new System.Drawing.Size(126, 53);
             this.buttonCheck.TabIndex = 30;
             this.buttonCheck.Text = "CHECK";
             this.buttonCheck.UseVisualStyleBackColor = false;
@@ -374,39 +424,45 @@
             // 
             // textBoxCheck
             // 
+            this.textBoxCheck.BackColor = System.Drawing.Color.Azure;
             this.textBoxCheck.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.textBoxCheck.Location = new System.Drawing.Point(1, 386);
+            this.textBoxCheck.Location = new System.Drawing.Point(9, 610);
+            this.textBoxCheck.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBoxCheck.Multiline = true;
             this.textBoxCheck.Name = "textBoxCheck";
             this.textBoxCheck.ScrollBars = System.Windows.Forms.ScrollBars.Both;
-            this.textBoxCheck.Size = new System.Drawing.Size(900, 176);
+            this.textBoxCheck.Size = new System.Drawing.Size(1716, 273);
             this.textBoxCheck.TabIndex = 31;
             // 
             // label2
             // 
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.label2.Location = new System.Drawing.Point(660, 10);
+            this.label2.Location = new System.Drawing.Point(1073, 11);
+            this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(74, 17);
+            this.label2.Size = new System.Drawing.Size(108, 25);
             this.label2.TabIndex = 33;
             this.label2.Text = "IdleTemp";
             // 
             // textBoxIdleTemp
             // 
+            this.textBoxIdleTemp.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.textBoxIdleTemp.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.textBoxIdleTemp.Location = new System.Drawing.Point(647, 30);
+            this.textBoxIdleTemp.Location = new System.Drawing.Point(1018, 41);
+            this.textBoxIdleTemp.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBoxIdleTemp.Name = "textBoxIdleTemp";
-            this.textBoxIdleTemp.Size = new System.Drawing.Size(102, 34);
+            this.textBoxIdleTemp.Size = new System.Drawing.Size(211, 49);
             this.textBoxIdleTemp.TabIndex = 32;
             // 
             // buttonWrite
             // 
             this.buttonWrite.BackColor = System.Drawing.Color.LightPink;
             this.buttonWrite.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.buttonWrite.Location = new System.Drawing.Point(1035, 513);
+            this.buttonWrite.Location = new System.Drawing.Point(1599, 507);
+            this.buttonWrite.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.buttonWrite.Name = "buttonWrite";
-            this.buttonWrite.Size = new System.Drawing.Size(84, 34);
+            this.buttonWrite.Size = new System.Drawing.Size(126, 53);
             this.buttonWrite.TabIndex = 34;
             this.buttonWrite.Text = "WRITE";
             this.buttonWrite.UseVisualStyleBackColor = false;
@@ -414,10 +470,10 @@
             // 
             // LiveProgramForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.SkyBlue;
-            this.ClientSize = new System.Drawing.Size(1172, 574);
+            this.BackColor = System.Drawing.Color.OldLace;
+            this.ClientSize = new System.Drawing.Size(1758, 897);
             this.Controls.Add(this.buttonWrite);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.textBoxIdleTemp);
@@ -453,6 +509,7 @@
             this.Controls.Add(this.labelProgNumber);
             this.Controls.Add(this.textBoxProgNumber);
             this.Controls.Add(this.buttonRead);
+            this.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.Name = "LiveProgramForm";
             this.Text = "LiveProgramForm";
             this.Load += new System.EventHandler(this.LiveProgramForm_Load);

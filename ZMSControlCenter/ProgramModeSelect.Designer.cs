@@ -46,13 +46,13 @@
             this.liveProgrammingMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.pageTitle = new System.Windows.Forms.Label();
             this.contentPanel = new System.Windows.Forms.Panel();
+            this.statusStrip = new System.Windows.Forms.StatusStrip();
+            this.portStatus = new System.Windows.Forms.ToolStripStatusLabel();
+            this.deviceSelected = new System.Windows.Forms.ToolStripStatusLabel();
             this.SelectZirconMS = new System.Windows.Forms.Button();
             this.SelectE3000 = new System.Windows.Forms.Button();
             this.SelectE1000 = new System.Windows.Forms.Button();
             this.SelectE20 = new System.Windows.Forms.Button();
-            this.statusStrip = new System.Windows.Forms.StatusStrip();
-            this.portStatus = new System.Windows.Forms.ToolStripStatusLabel();
-            this.deviceSelected = new System.Windows.Forms.ToolStripStatusLabel();
             this.menuStrip.SuspendLayout();
             this.contentPanel.SuspendLayout();
             this.statusStrip.SuspendLayout();
@@ -70,7 +70,7 @@
             this.liveControlMenu});
             this.menuStrip.Location = new System.Drawing.Point(0, 0);
             this.menuStrip.Name = "menuStrip";
-            this.menuStrip.Size = new System.Drawing.Size(1758, 42);
+            this.menuStrip.Size = new System.Drawing.Size(1758, 48);
             this.menuStrip.TabIndex = 3;
             // 
             // toolStripMenuItem1
@@ -81,7 +81,7 @@
             this.e3000ToolStripMenuItem,
             this.zMasterSToolStripMenuItem});
             this.toolStripMenuItem1.Name = "toolStripMenuItem1";
-            this.toolStripMenuItem1.Size = new System.Drawing.Size(106, 38);
+            this.toolStripMenuItem1.Size = new System.Drawing.Size(106, 36);
             this.toolStripMenuItem1.Text = "Device";
             // 
             // e20ToolStripMenuItem
@@ -114,7 +114,7 @@
             this.openMenu,
             this.saveMenuItem});
             this.fileMenu.Name = "fileMenu";
-            this.fileMenu.Size = new System.Drawing.Size(71, 38);
+            this.fileMenu.Size = new System.Drawing.Size(71, 36);
             this.fileMenu.Text = "&File";
             // 
             // openMenu
@@ -151,7 +151,7 @@
             this.editMenu.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.programEditorMenuItem});
             this.editMenu.Name = "editMenu";
-            this.editMenu.Size = new System.Drawing.Size(74, 38);
+            this.editMenu.Size = new System.Drawing.Size(74, 36);
             this.editMenu.Text = "&Edit";
             // 
             // programEditorMenuItem
@@ -167,25 +167,25 @@
             this.usbOperationsMenuItem,
             this.disconnectMenuItem});
             this.connectMenu.Name = "connectMenu";
-            this.connectMenu.Size = new System.Drawing.Size(123, 38);
+            this.connectMenu.Size = new System.Drawing.Size(123, 36);
             this.connectMenu.Text = "&Connect";
             // 
             // selectPortMenuItem
             // 
             this.selectPortMenuItem.Name = "selectPortMenuItem";
-            this.selectPortMenuItem.Size = new System.Drawing.Size(321, 44);
+            this.selectPortMenuItem.Size = new System.Drawing.Size(391, 44);
             this.selectPortMenuItem.Text = "&Device and COM Port...";
             // 
             // usbOperationsMenuItem
             // 
             this.usbOperationsMenuItem.Name = "usbOperationsMenuItem";
-            this.usbOperationsMenuItem.Size = new System.Drawing.Size(321, 44);
+            this.usbOperationsMenuItem.Size = new System.Drawing.Size(391, 44);
             this.usbOperationsMenuItem.Text = "&USB Operations";
             // 
             // disconnectMenuItem
             // 
             this.disconnectMenuItem.Name = "disconnectMenuItem";
-            this.disconnectMenuItem.Size = new System.Drawing.Size(321, 44);
+            this.disconnectMenuItem.Size = new System.Drawing.Size(391, 44);
             this.disconnectMenuItem.Text = "&Disconnect";
             // 
             // liveControlMenu
@@ -194,7 +194,7 @@
             this.liveMonitorMenuItem,
             this.liveProgrammingMenuItem});
             this.liveControlMenu.Name = "liveControlMenu";
-            this.liveControlMenu.Size = new System.Drawing.Size(162, 38);
+            this.liveControlMenu.Size = new System.Drawing.Size(162, 36);
             this.liveControlMenu.Text = "&Live Control";
             // 
             // liveMonitorMenuItem
@@ -214,11 +214,11 @@
             this.pageTitle.BackColor = System.Drawing.SystemColors.ControlLight;
             this.pageTitle.Dock = System.Windows.Forms.DockStyle.Top;
             this.pageTitle.Font = new System.Drawing.Font("Segoe UI", 14F, System.Drawing.FontStyle.Bold);
-            this.pageTitle.Location = new System.Drawing.Point(0, 42);
+            this.pageTitle.Location = new System.Drawing.Point(0, 48);
             this.pageTitle.Margin = new System.Windows.Forms.Padding(6, 0, 6, 0);
             this.pageTitle.Name = "pageTitle";
             this.pageTitle.Padding = new System.Windows.Forms.Padding(24, 0, 0, 0);
-            this.pageTitle.Size = new System.Drawing.Size(1758, 33);
+            this.pageTitle.Size = new System.Drawing.Size(1758, 66);
             this.pageTitle.TabIndex = 2;
             this.pageTitle.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.pageTitle.Click += new System.EventHandler(this.pageTitle_Click);
@@ -231,52 +231,12 @@
             this.contentPanel.Controls.Add(this.SelectE1000);
             this.contentPanel.Controls.Add(this.SelectE20);
             this.contentPanel.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.contentPanel.Location = new System.Drawing.Point(0, 75);
+            this.contentPanel.Location = new System.Drawing.Point(0, 114);
             this.contentPanel.Margin = new System.Windows.Forms.Padding(6);
             this.contentPanel.Name = "contentPanel";
-            this.contentPanel.Size = new System.Drawing.Size(1758, 688);
+            this.contentPanel.Size = new System.Drawing.Size(1758, 649);
             this.contentPanel.TabIndex = 0;
-            //
-            // SelectZirconMS
-            //
-            this.SelectZirconMS.Location = new System.Drawing.Point(900, 42);
-            this.SelectZirconMS.Name = "SelectZirconMS";
-            this.SelectZirconMS.Size = new System.Drawing.Size(235, 62);
-            this.SelectZirconMS.TabIndex = 3;
-            this.SelectZirconMS.Text = "ZirconMaster S";
-            this.SelectZirconMS.UseVisualStyleBackColor = true;
-            this.SelectZirconMS.Click += new System.EventHandler(this.SelectZirconMaster);
-            //
-            // SelectE3000
-            //
-            this.SelectE3000.Location = new System.Drawing.Point(613, 42);
-            this.SelectE3000.Name = "SelectE3000";
-            this.SelectE3000.Size = new System.Drawing.Size(235, 62);
-            this.SelectE3000.TabIndex = 2;
-            this.SelectE3000.Text = "E3000";
-            this.SelectE3000.UseVisualStyleBackColor = true;
-            this.SelectE3000.Click += new System.EventHandler(this.SelectE3000Device);
-            //
-            // SelectE1000
-            //
-            this.SelectE1000.Location = new System.Drawing.Point(326, 42);
-            this.SelectE1000.Name = "SelectE1000";
-            this.SelectE1000.Size = new System.Drawing.Size(235, 62);
-            this.SelectE1000.TabIndex = 1;
-            this.SelectE1000.Text = "E1000";
-            this.SelectE1000.UseVisualStyleBackColor = true;
-            this.SelectE1000.Click += new System.EventHandler(this.SelectE1000Device);
-            //
-            // SelectE20
-            //
-            this.SelectE20.Location = new System.Drawing.Point(39, 42);
-            this.SelectE20.Name = "SelectE20";
-            this.SelectE20.Size = new System.Drawing.Size(235, 62);
-            this.SelectE20.TabIndex = 0;
-            this.SelectE20.Text = "E15";
-            this.SelectE20.UseVisualStyleBackColor = true;
-            this.SelectE20.Click += new System.EventHandler(this.SelectE15);
-            //
+            // 
             // statusStrip
             // 
             this.statusStrip.ImageScalingSize = new System.Drawing.Size(32, 32);
@@ -302,6 +262,46 @@
             this.deviceSelected.Size = new System.Drawing.Size(224, 32);
             this.deviceSelected.Text = "Device not selected";
             this.deviceSelected.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // SelectZirconMS
+            // 
+            this.SelectZirconMS.Location = new System.Drawing.Point(1168, 63);
+            this.SelectZirconMS.Name = "SelectZirconMS";
+            this.SelectZirconMS.Size = new System.Drawing.Size(235, 62);
+            this.SelectZirconMS.TabIndex = 3;
+            this.SelectZirconMS.Text = "ZirconMaster S";
+            this.SelectZirconMS.UseVisualStyleBackColor = true;
+            this.SelectZirconMS.Click += new System.EventHandler(this.SelectZirconMaster);
+            // 
+            // SelectE3000
+            // 
+            this.SelectE3000.Location = new System.Drawing.Point(1168, 131);
+            this.SelectE3000.Name = "SelectE3000";
+            this.SelectE3000.Size = new System.Drawing.Size(235, 62);
+            this.SelectE3000.TabIndex = 2;
+            this.SelectE3000.Text = "E3000";
+            this.SelectE3000.UseVisualStyleBackColor = true;
+            this.SelectE3000.Click += new System.EventHandler(this.SelectE3000Device);
+            // 
+            // SelectE1000
+            // 
+            this.SelectE1000.Location = new System.Drawing.Point(1168, 199);
+            this.SelectE1000.Name = "SelectE1000";
+            this.SelectE1000.Size = new System.Drawing.Size(235, 62);
+            this.SelectE1000.TabIndex = 1;
+            this.SelectE1000.Text = "E1000";
+            this.SelectE1000.UseVisualStyleBackColor = true;
+            this.SelectE1000.Click += new System.EventHandler(this.SelectE1000Device);
+            // 
+            // SelectE20
+            // 
+            this.SelectE20.Location = new System.Drawing.Point(1168, 267);
+            this.SelectE20.Name = "SelectE20";
+            this.SelectE20.Size = new System.Drawing.Size(235, 62);
+            this.SelectE20.TabIndex = 0;
+            this.SelectE20.Text = "E15";
+            this.SelectE20.UseVisualStyleBackColor = true;
+            this.SelectE20.Click += new System.EventHandler(this.SelectE15);
             // 
             // ProgramModeSelect
             // 
@@ -336,9 +336,9 @@
         private System.Windows.Forms.ToolStripMenuItem e3000ToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem zMasterSToolStripMenuItem;
         private System.Windows.Forms.ToolStripStatusLabel deviceSelected;
-        private System.Windows.Forms.Button SelectE20;
+        private System.Windows.Forms.Button SelectZirconMS;
         private System.Windows.Forms.Button SelectE3000;
         private System.Windows.Forms.Button SelectE1000;
-        private System.Windows.Forms.Button SelectZirconMS;
+        private System.Windows.Forms.Button SelectE20;
     }
 }

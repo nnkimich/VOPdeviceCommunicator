@@ -1,11 +1,8 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
 
 namespace E3000Communicator
 {
-     [Serializable()]
+    [Serializable()]
     public class UserProgramError
     {
         public int ID = -1;

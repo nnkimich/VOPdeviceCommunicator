@@ -1,10 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
 using System.Drawing;
-using System.Linq;
-using System.Text;
 using System.Windows.Forms;
 
 namespace E3000Communicator
@@ -438,19 +434,19 @@ namespace E3000Communicator
                     + curProg;
                 errList.Add(upr);
             }
-            if (vacRunTemp>=vacStopTemp)
+            if (vacRunTemp >= vacStopTemp)
             {
                 string upr = "vacRunTemp > = vacStopTemp"
-                    + vacRunTemp+"  "+vacStopTemp;
+                    + vacRunTemp + "  " + vacStopTemp;
                 errList.Add(upr);
             }
-            if (vacRunTemp >1250)
+            if (vacRunTemp > 1250)
             {
                 string upr = "vacRunTemp > 1250  "
-                    + vacRunTemp ;
+                    + vacRunTemp;
                 errList.Add(upr);
             }
-            if (vacStopTemp>1250)
+            if (vacStopTemp > 1250)
             {
                 string upr = "vacStopTemp > 1250  "
                      + vacStopTemp;
@@ -568,7 +564,7 @@ namespace E3000Communicator
                 {
                     MessageBox.Show("No respond to command WRITE");
                 }
-                
+
             }
         }
     }

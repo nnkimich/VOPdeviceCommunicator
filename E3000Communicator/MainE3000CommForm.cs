@@ -1,13 +1,8 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Windows.Forms;
 using System.IO;
 using System.Threading;
+using System.Windows.Forms;
 
 namespace E3000Communicator
 {
@@ -613,75 +608,75 @@ namespace E3000Communicator
             {
                 String fileName = openFileDialog1.FileName;
                 fileNamesave = fileName;
-                transferFileName=fileName;
+                transferFileName = fileName;
                 String line = null;
                 List<string> lineBuffer = new List<string>();
                 sendProgramFile.Clear();
                 using (StreamReader sr = new StreamReader(fileName, System.Text.Encoding.UTF8))
                 {
-                 
+
                     while ((line = sr.ReadLine()) != null)
                     {
                         lineBuffer.Add(line);
                     }
-                
-                }
-             
-                    errorsProgramFile.Clear();
-                    lineNumber=1;
-                    foreach(string line1 in lineBuffer)
-                    {
-                        if (line1.StartsWith("$"))
-                        {
-                            break;
-                        }
-                        errorProgramCheck(line1);
-                        lineNumber++;
-                      
 
-                    }
-                    if(errorsProgramFile.Count!=0)
+                }
+
+                errorsProgramFile.Clear();
+                lineNumber = 1;
+                foreach (string line1 in lineBuffer)
+                {
+                    if (line1.StartsWith("$"))
                     {
-                        ErrorsFormE3000 er3=new ErrorsFormE3000();
-                        er3.Text = "ERRORS IN FILE:" + transferFileName;
-                        er3.ShowDialog();
-                        return;
+                        break;
                     }
-                    sendProgramFile.Add("$");
+                    errorProgramCheck(line1);
+                    lineNumber++;
+
+
+                }
+                if (errorsProgramFile.Count != 0)
+                {
+                    ErrorsFormE3000 er3 = new ErrorsFormE3000();
+                    er3.Text = "ERRORS IN FILE:" + transferFileName;
+                    er3.ShowDialog();
+                    return;
+                }
+                sendProgramFile.Add("$");
+                printSendProgramFileHelp();
+                button5.Enabled = true;
+                fullUserProgram E1000P = new fullUserProgram(MainE15CommForm.sendProgramFile);
+                if (E1000P.errorsCount == 0 && E1000P.activePrograms != 0)
+                {
                     printSendProgramFileHelp();
                     button5.Enabled = true;
-                    fullUserProgram E1000P = new fullUserProgram(MainE15CommForm.sendProgramFile);
-                    if (E1000P.errorsCount == 0 && E1000P.activePrograms != 0)
+                    button9.Visible = true;
+                }
+                else if (E1000P.errorsCount != 0)
+                {
+                    textBox1.Clear();
+                    foreach (UserProgramItem it in E1000P.programs)
                     {
-                        printSendProgramFileHelp();
-                        button5.Enabled = true;
-                        button9.Visible = true;
-                    }
-                    else if (E1000P.errorsCount != 0)
-                    {
-                        textBox1.Clear();
-                        foreach (UserProgramItem it in E1000P.programs)
+                        if (it.errors.Count != 0)
                         {
-                            if (it.errors.Count != 0)
+                            foreach (UserProgramError lq in it.errors)
                             {
-                                foreach (UserProgramError lq in it.errors)
-                                {
-                                    textBox1.AppendText("Prg" + it.number + "/Err" + lq.ID + "   " + lq.discription + "\r\n");
-                                }
+                                textBox1.AppendText("Prg" + it.number + "/Err" + lq.ID + "   " + lq.discription + "\r\n");
                             }
                         }
                     }
-                    else
-                    {
-                        textBox1.Clear();
-                        textBox1.AppendText("File : " + fileName + " contains no active programs\r\n");
-                    }
+                }
+                else
+                {
+                    textBox1.Clear();
+                    textBox1.AppendText("File : " + fileName + " contains no active programs\r\n");
+                }
 
-                    //   foreach (String s in sFile)
-                    //   {
-                    //        textBox1.AppendText(s);
-                    //   }
-                
+                //   foreach (String s in sFile)
+                //   {
+                //        textBox1.AppendText(s);
+                //   }
+
             }
 
         }
@@ -959,8 +954,8 @@ namespace E3000Communicator
             String sa = null;
             int seconds = 0;
             SerialPortTest.SerialPortTest.clearRxBuffer();
-           
-            
+
+
             this.Invoke(new NoParamDelegate(textBox1.Clear));
             Console.Beep(3000, 1000);
             while ((sa = SerialPortTest.SerialPortTest.getLineFromRS232()) != null) ;
@@ -968,8 +963,8 @@ namespace E3000Communicator
             foreach (string s in sFile)
             {
                 SerialPortTest.SerialPortTest.myPort.Write(s);
-              //  this.Invoke(new StringParamDelegate(AppendTextToTextBox), new object[] { "line:" + i + "  _____________  " + s });
-                
+                //  this.Invoke(new StringParamDelegate(AppendTextToTextBox), new object[] { "line:" + i + "  _____________  " + s });
+
                 if ((sa = SerialPortTest.SerialPortTest.getLineFromRS232WithTimeout(300)) == null)
                 {
                     this.Invoke(new StringParamDelegate(AppendTextToTextBox), new object[] { "line:" + i + "  _____________  " + s });
@@ -980,7 +975,7 @@ namespace E3000Communicator
                     this.Invoke(new StringParamDelegate(AppendTextToTextBox), new object[] { "line:" + i + "  " + sa + "  " + s });
 
                 }
-                
+
                 i++;
                 delayMs(200);
             }
@@ -1347,9 +1342,9 @@ namespace E3000Communicator
         {
             FormEditorUserPrograms FormEditor = new FormEditorUserPrograms();
             string caption = null;
-           
-                caption = "Edit User Programs for E3000 furnace File :" + fileNamesave;
-           
+
+            caption = "Edit User Programs for E3000 furnace File :" + fileNamesave;
+
             FormEditor.Text = caption;
             FormEditor.ShowDialog();
         }
@@ -1381,7 +1376,7 @@ namespace E3000Communicator
                 len = Convert.ToInt16(qq, 16);
                 qq = ll.Substring(3, 4);
                 adr = Convert.ToInt16(qq, 16);
-                index=9;
+                index = 9;
                 for (j = 0; j < len; j++)
                 {
                     qq = ll.Substring(index, 2);
@@ -1407,7 +1402,7 @@ namespace E3000Communicator
         }
         private void bChipHex_Click(object sender, EventArgs e)
         {
-           
+
             openFileDialog1.Title = "Read E3000 Extra Text Chip from .hex file :";
             openFileDialog1.Filter = "Intel Hex Files|*.hex";
             if (openFileDialog1.ShowDialog() == DialogResult.OK)
@@ -1482,7 +1477,7 @@ namespace E3000Communicator
                     {
                         error(qq, 8);
                     }
-               
+
                 }
             }
         }

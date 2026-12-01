@@ -1,11 +1,10 @@
 ﻿extern alias E3000External;
-
+using SerialPortTest;
 using System;
 using System.Drawing;
 using System.IO.Ports;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using SerialPortTest;
 using LegacyE1000Data = global::E1000Communicator.E1000CommunicatorData;
 using LegacyE1000Form = global::E1000Communicator.Form2;
 using LegacyE3000Data = E3000External::E3000Communicator.E1000CommunicatorData;

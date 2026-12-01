@@ -1,11 +1,10 @@
-﻿using System;
+﻿using SerialPortTest;
+using System;
 using System.Collections.Generic;
-using System.Linq;
-using System.Windows.Forms;
-using SerialPortTest;
+using System.IO;
 using System.Runtime.Serialization;
 using System.Runtime.Serialization.Formatters.Binary;
-using System.IO;
+using System.Windows.Forms;
 
 namespace E1000Communicator
 {
@@ -78,11 +77,11 @@ namespace E1000Communicator
         {
             string s = "";
             int qq;
-            qq=val/(60);
-            s=s+pr232digit(qq,2);
-            s=s+(":");
-            qq=val%(60);
-            s=s+pr232digit(qq,2);
+            qq = val / (60);
+            s = s + pr232digit(qq, 2);
+            s = s + (":");
+            qq = val % (60);
+            s = s + pr232digit(qq, 2);
             return s;
         }
         string pr232digit(int val, int num)
@@ -103,98 +102,98 @@ namespace E1000Communicator
             if (this.furnace == SerialPortTest.FurnaceType.E10)
             {
                 s = String.Format("P{0:D2} N={1} IDTP={2:D4} PRTM={3} DRTP={4:D4} DRTM={5} FRS={6:D3} FTP={7:D4} FTM={8} C1TM={9} C2TM={10} VL={11:D3} VRTP={12:D4} VRTM={13} VSTP={14:D4} VSTM={15}#",
-                    this.number,this.nameToString(),this.idleTemp,timeToString(this.preDryTime),this.entryTemp,timeToString(this.dry1Time),this.fire2Rate,
-                    this.fire2Temp,timeToString(this.fire2Time),timeToString(this.cool1Time),timeToString(this.cool2Time),this.vacLevel,this.vacRunTemp,timeToString(this.vacRunTime),this.vacStopTemp,timeToString(this.vacStopTime));
+                    this.number, this.nameToString(), this.idleTemp, timeToString(this.preDryTime), this.entryTemp, timeToString(this.dry1Time), this.fire2Rate,
+                    this.fire2Temp, timeToString(this.fire2Time), timeToString(this.cool1Time), timeToString(this.cool2Time), this.vacLevel, this.vacRunTemp, timeToString(this.vacRunTime), this.vacStopTemp, timeToString(this.vacStopTime));
             }
             else if (this.furnace == SerialPortTest.FurnaceType.E1000)
             {
-                 string d2rs_ch,f1rs_ch,c1tp_ch,vl_ch,pr_ch;
-                 d2rs_ch = "=";
-                 f1rs_ch = "=";
-                 c1tp_ch = "=";
-                 vl_ch = "=";
-                 pr_ch = "=";
+                string d2rs_ch, f1rs_ch, c1tp_ch, vl_ch, pr_ch;
+                d2rs_ch = "=";
+                f1rs_ch = "=";
+                c1tp_ch = "=";
+                vl_ch = "=";
+                pr_ch = "=";
 
-                 if (this.dry2Skip)
-                 {
+                if (this.dry2Skip)
+                {
 
-                     d2rs_ch = "~";
-                 }
-                 if (this.fire1Skip)
-                 {
-                     f1rs_ch = "~";
-                 }
-                 if (this.cool1Skip)
-                 {
+                    d2rs_ch = "~";
+                }
+                if (this.fire1Skip)
+                {
+                    f1rs_ch = "~";
+                }
+                if (this.cool1Skip)
+                {
 
-                     c1tp_ch = "~";
-                 }
-                 if (this.vacSkip)
-                 {
-                     vl_ch = "~";
-                 }
-                 if (this.pressSkip)
-                 {
-                     pr_ch = "~";
-                 }
-                 s = s + pr232digit(this.number, 3);
-                 s=s+(" IDTP=");
-                 s = s + pr232digit(this.idleTemp, 4);
-                 s = s + (" PRTM=");
-                 s = s + pr232_ms(this.preDryTime);
-                 s = s + (" D1TP=");
-                 s = s + pr232digit(this.entryTemp, 4);
-                 s = s + (" D1TM=");
-                 s = s + pr232_ms(this.dry1Time);
-                 s = s + (" D2RS");
-                 s=s+(d2rs_ch);
-                 s = s + pr232digit(this.dry2Rate, 3);
-                 s = s + (" D2TP=");
-                 s = s + pr232digit(this.dry2Temp, 4);
-                 s = s + (" D2TM=");
-                 s = s + pr232_ms(this.dry2Time);
-                 s = s + (" F1RS");
-                 s = s + (f1rs_ch);
-                 s = s + pr232digit(this.fire1Rate, 3);
-                 s = s + (" F1TP=");
-                 s = s + pr232digit(this.fire1Temp, 4);
-                 s = s + (" F1TM=");
-                 s = s + pr232_ms(this.fire1Time);
-                 s = s + (" F2RS=");
-                 s = s + pr232digit(this.fire2Rate, 3);
-                 s = s + (" F2TP=");
-                 s = s + pr232digit(this.fire2Temp, 4);
-                 s = s + (" F2TM=");
-                 s = s + pr232_ms(this.fire2Time);
-                 s = s + (" C1TP");
-                 s = s + (c1tp_ch);
-                 s = s + pr232digit(this.cool1Temp, 4);
-                 s = s + (" C1TM=");
-                 s = s + pr232_ms(this.cool1Time);
-                 s = s + (" C2TM=");
-                 s = s + pr232_ms(this.cool2Time);
-                 s = s + (" VL");
-                 s = s + (vl_ch);
-                 s = s + pr232digit(this.vacLevel, 3);
-                 s = s + (" VRTP=");
-                 s = s + pr232digit(this.vacRunTemp, 4);
-                 s = s + (" VRTM=");
-                 s = s + pr232_ms(this.vacRunTime);
-                 s = s + (" VSTP=");
-                 s = s + pr232digit(this.vacStopTemp, 4);
-                 s = s + (" VSTM=");
-                 s = s + pr232_ms(this.vacStopTime);
-                 s = s + (" N=");
-                 string qq = "";
-                 for (int i = 0; i < 8; i++) s=s+this.name[i];
-                 s = s + (" PR=");
-                 s = s + pr232digit(this.pressRate, 2);
-                 s = s + (" PTM");
-                 s = s + (pr_ch);
-                 s = s + pr232_ms(this.pressTime);
-                 s = s + (" PSTM=");
-                 s = s + pr232digit(this.stopSpeed, 4);
-                 s = s + "#";
+                    c1tp_ch = "~";
+                }
+                if (this.vacSkip)
+                {
+                    vl_ch = "~";
+                }
+                if (this.pressSkip)
+                {
+                    pr_ch = "~";
+                }
+                s = s + pr232digit(this.number, 3);
+                s = s + (" IDTP=");
+                s = s + pr232digit(this.idleTemp, 4);
+                s = s + (" PRTM=");
+                s = s + pr232_ms(this.preDryTime);
+                s = s + (" D1TP=");
+                s = s + pr232digit(this.entryTemp, 4);
+                s = s + (" D1TM=");
+                s = s + pr232_ms(this.dry1Time);
+                s = s + (" D2RS");
+                s = s + (d2rs_ch);
+                s = s + pr232digit(this.dry2Rate, 3);
+                s = s + (" D2TP=");
+                s = s + pr232digit(this.dry2Temp, 4);
+                s = s + (" D2TM=");
+                s = s + pr232_ms(this.dry2Time);
+                s = s + (" F1RS");
+                s = s + (f1rs_ch);
+                s = s + pr232digit(this.fire1Rate, 3);
+                s = s + (" F1TP=");
+                s = s + pr232digit(this.fire1Temp, 4);
+                s = s + (" F1TM=");
+                s = s + pr232_ms(this.fire1Time);
+                s = s + (" F2RS=");
+                s = s + pr232digit(this.fire2Rate, 3);
+                s = s + (" F2TP=");
+                s = s + pr232digit(this.fire2Temp, 4);
+                s = s + (" F2TM=");
+                s = s + pr232_ms(this.fire2Time);
+                s = s + (" C1TP");
+                s = s + (c1tp_ch);
+                s = s + pr232digit(this.cool1Temp, 4);
+                s = s + (" C1TM=");
+                s = s + pr232_ms(this.cool1Time);
+                s = s + (" C2TM=");
+                s = s + pr232_ms(this.cool2Time);
+                s = s + (" VL");
+                s = s + (vl_ch);
+                s = s + pr232digit(this.vacLevel, 3);
+                s = s + (" VRTP=");
+                s = s + pr232digit(this.vacRunTemp, 4);
+                s = s + (" VRTM=");
+                s = s + pr232_ms(this.vacRunTime);
+                s = s + (" VSTP=");
+                s = s + pr232digit(this.vacStopTemp, 4);
+                s = s + (" VSTM=");
+                s = s + pr232_ms(this.vacStopTime);
+                s = s + (" N=");
+                //string qq = "";
+                for (int i = 0; i < 8; i++) s = s + this.name[i];
+                s = s + (" PR=");
+                s = s + pr232digit(this.pressRate, 2);
+                s = s + (" PTM");
+                s = s + (pr_ch);
+                s = s + pr232_ms(this.pressTime);
+                s = s + (" PSTM=");
+                s = s + pr232digit(this.stopSpeed, 4);
+                s = s + "#";
                 /*
                       
    
@@ -392,13 +391,13 @@ namespace E1000Communicator
                 checkTimeFormat(this.cool2TimeText, "OPEN TIME");
                 checkTimeFormat(this.vacRunTimeText, "VACUUM RUN TIME");
                 checkTimeFormat(this.vacStopTimeText, "VACUUM STOP TIME");
-              
-              
-               
-               
-               
+
+
+
+
+
             }
-            
+
         }
         public string nameToString()
         {
@@ -424,7 +423,7 @@ namespace E1000Communicator
                 }
                 else
                 {
-                    num = num + this.nameToString()  ;
+                    num = num + this.nameToString();
                 }
                 return num;
             }
@@ -506,7 +505,7 @@ namespace E1000Communicator
                     continue;
                 }
                 UserProgramError upr = new UserProgramError(201, "Program line bad symbol [" + i + "] : " + line);
-        //        this.errors.Clear();
+                //        this.errors.Clear();
                 this.errors.Add(upr);
                 return;
             }
@@ -578,14 +577,14 @@ namespace E1000Communicator
             this.checkForErrors();
             this.isEmpty = false;
             this.originalLine = line;
-            if(this.errors.Count==0)
+            if (this.errors.Count == 0)
             {
-                this.textLine=this.getTextLine();
+                this.textLine = this.getTextLine();
                 if (!this.originalLine.Equals(this.textLine))
                 {
-                   
+
                     Form2.error("Bad equals of text lines", 122);
-                    
+
                 }
             }
 
@@ -669,7 +668,7 @@ namespace E1000Communicator
                 }
                 else
                 {
-                    
+
                 }
             }
         }

@@ -7,8 +7,6 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SerialPortTest", "SerialPor
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "E1000Communicator", "E1000Communicator\E1000Communicator.csproj", "{8E09BD19-4E82-482A-81A0-37A3B1932D13}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "E10Communicator", "E10Communicator\E10Communicator.csproj", "{E97FD7DB-0AA9-4AD0-B384-CB1BF059DA4B}"
-EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZMasterCommunicator", "ZMSControlCenter\ZMasterCommunicator.csproj", "{69EF1C74-40B2-40A7-88F5-A42691C2FBE8}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "E15Communicator", "E15Communicator\E15Communicator.csproj", "{1D49B35B-7B89-4920-8D86-DA969DAFC4DD}"
@@ -29,10 +27,6 @@ Global
 		{8E09BD19-4E82-482A-81A0-37A3B1932D13}.Debug|x86.Build.0 = Debug|x86
 		{8E09BD19-4E82-482A-81A0-37A3B1932D13}.Release|x86.ActiveCfg = Release|x86
 		{8E09BD19-4E82-482A-81A0-37A3B1932D13}.Release|x86.Build.0 = Release|x86
-		{E97FD7DB-0AA9-4AD0-B384-CB1BF059DA4B}.Debug|x86.ActiveCfg = Debug|x86
-		{E97FD7DB-0AA9-4AD0-B384-CB1BF059DA4B}.Debug|x86.Build.0 = Debug|x86
-		{E97FD7DB-0AA9-4AD0-B384-CB1BF059DA4B}.Release|x86.ActiveCfg = Release|x86
-		{E97FD7DB-0AA9-4AD0-B384-CB1BF059DA4B}.Release|x86.Build.0 = Release|x86
 		{69EF1C74-40B2-40A7-88F5-A42691C2FBE8}.Debug|x86.ActiveCfg = Debug|x86
 		{69EF1C74-40B2-40A7-88F5-A42691C2FBE8}.Debug|x86.Build.0 = Debug|x86
 		{69EF1C74-40B2-40A7-88F5-A42691C2FBE8}.Release|x86.ActiveCfg = Release|x86

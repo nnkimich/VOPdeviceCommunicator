@@ -1,10 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
 using System.Drawing;
-using System.Linq;
-using System.Text;
 using System.IO;
 using System.Windows.Forms;
 
@@ -12,7 +8,7 @@ namespace E3000Communicator
 {
     public partial class FormEditorUserPrograms : Form
     {
-        public  static fullUserProgram E1000P = new fullUserProgram();
+        public static fullUserProgram E1000P = new fullUserProgram();
         public static List<int> selectedIndexses = new List<int>();
         public static bool isMultipleSelect = false;
         public UserProgramForEdit use;
@@ -28,47 +24,47 @@ namespace E3000Communicator
         static int xStep = -1;
         void makeActiveList(int num)
         {
-             this.listBoxSourcePrograms.Items.Clear();
-                for (int i = 0; i < 251; i++)
+            this.listBoxSourcePrograms.Items.Clear();
+            for (int i = 0; i < 251; i++)
+            {
+                if (!E1000P.programs[i].isEmpty)
                 {
-                    if (!E1000P.programs[i].isEmpty)
-                    {
-                        this.listBoxSourcePrograms.Items.Add(E1000P.programs[i]);
-                    }
+                    this.listBoxSourcePrograms.Items.Add(E1000P.programs[i]);
+                }
 
-                }
-                
-                if (this.listBoxSourcePrograms.Items.Count != 0)
-                {
-                    this.listBoxSourcePrograms.SelectedIndex = num;
-                }
-                else
-                {
-                    this.listBoxSourcePrograms.SelectedIndex = -1;
-                }
+            }
+
+            if (this.listBoxSourcePrograms.Items.Count != 0)
+            {
+                this.listBoxSourcePrograms.SelectedIndex = num;
+            }
+            else
+            {
+                this.listBoxSourcePrograms.SelectedIndex = -1;
+            }
 
 
         }
         public FormEditorUserPrograms()
         {
             InitializeComponent();
-         //   E1000P.programs[0].isEmpty = false;
-         //   E1000P.programs[0].setName("000Programs");
+            //   E1000P.programs[0].isEmpty = false;
+            //   E1000P.programs[0].setName("000Programs");
             if (MainE15CommForm.sendProgramFile.Count != 0)
             {
                 E1000P = new fullUserProgram(MainE15CommForm.sendProgramFile);
                 makeActiveList(0);
-               
+
             }
-            
+
         }
 
         private void button1_Click(object sender, EventArgs e)
         {
             E1000P.programs[1].idleTemp++;
             this.listBoxSourcePrograms.Refresh();
-           // this.listBoxSourcePrograms.Items[1] = E1000P.programs[1];
-           
+            // this.listBoxSourcePrograms.Items[1] = E1000P.programs[1];
+
         }
 
         private void FormEditorUserPrograms_Load(object sender, EventArgs e)
@@ -161,7 +157,7 @@ namespace E3000Communicator
             {
                 return;
             }
-            int x=selectedIndexses[0];
+            int x = selectedIndexses[0];
             usp = UserProgramItem.clone(E1000P.programs[sourceNum]);
             usp.number = x;
             UserProgramItem usa = UserProgramItem.clone(E1000P.programs[x]);
@@ -174,8 +170,8 @@ namespace E3000Communicator
 
         private void buttonSelEn_Click(object sender, EventArgs e)
         {
-          
-          
+
+
             selectedIndexses = null;
             isMultipleSelect = true;
             SelectForm sf = new SelectForm();
@@ -186,13 +182,13 @@ namespace E3000Communicator
             {
                 return;
             }
-         
+
             foreach (int x in selectedIndexses)
             {
 
                 E1000P.programs[x].isEmpty = false;
             }
-        
+
             makeActiveList(0);
 
         }
@@ -228,7 +224,7 @@ namespace E3000Communicator
         {
             makeVerify = false;
             selIndex = listBoxSourcePrograms.SelectedIndex;
-            use = new UserProgramForEdit(( UserProgramItem) listBoxSourcePrograms.Items[listBoxSourcePrograms.SelectedIndex]);
+            use = new UserProgramForEdit((UserProgramItem)listBoxSourcePrograms.Items[listBoxSourcePrograms.SelectedIndex]);
             printData(use);
             makeVerify = true;
         }
@@ -239,7 +235,7 @@ namespace E3000Communicator
         private void printData(UserProgramForEdit up)
         {
             this.tbIdleTempTxt.Clear();
-            this.tbIdleTempTxt.AppendText(String.Format("Idle Temp {0:0000}-{1:0000} C",up.lim.dIdleTemp,up.lim.uIdleTemp));
+            this.tbIdleTempTxt.AppendText(String.Format("Idle Temp {0:0000}-{1:0000} C", up.lim.dIdleTemp, up.lim.uIdleTemp));
             this.tbIdleTempVal.Clear();
             this.tbIdleTempVal.AppendText(String.Format("{0:0000}", up.upi.idleTemp));
 
@@ -248,7 +244,7 @@ namespace E3000Communicator
             this.tbStandbyTempVal.Clear();
             this.tbStandbyTempVal.AppendText(String.Format("{0:0000}", up.upi.entryTemp));
 
-           
+
 
             this.tbFire1TempTxt.Clear();
             this.tbFire1TempTxt.AppendText(String.Format("Fire1 Temp {0:0000}-{1:0000} C", up.lim.dFire1Temp, up.lim.uFire1Temp));
@@ -278,7 +274,7 @@ namespace E3000Communicator
             this.tbDryTimeVal.Clear();
             this.tbDryTimeVal.AppendText(up.upi.timeToString(up.upi.dry1Time));
 
-          
+
             this.tbFire1TimeVal.Clear();
             this.tbFire1TimeVal.AppendText(up.upi.timeToString(up.upi.fire1Time));
 
@@ -294,12 +290,12 @@ namespace E3000Communicator
             this.tbPressTimeVal.Clear();
             this.tbPressTimeVal.AppendText(up.upi.timeToString(up.upi.pressTime));
 
-          
+
 
             this.tbVacStopTimeVal.Clear();
             this.tbVacStopTimeVal.AppendText(up.upi.timeToString(up.upi.vacStopTime));
 
-           
+
 
             this.tbFire2RateVal.Clear();
             this.tbFire2RateVal.AppendText(String.Format("{0:000}", up.upi.fire2Rate));
@@ -307,9 +303,9 @@ namespace E3000Communicator
             this.tbFire1RateVal.Clear();
             this.tbFire1RateVal.AppendText(String.Format("{0:000}", up.upi.fire1Rate));
 
-         
 
-           
+
+
 
             string qq = "";
             for (int i = 0; i < 24; i++) qq = qq + up.upi.name[i];
@@ -317,10 +313,10 @@ namespace E3000Communicator
             this.tbProgramNameVal.Clear();
             this.tbProgramNameVal.AppendText(qq);
 
-           
-        
 
-           
+
+
+
             if (!up.upi.fire1Skip)
             {
                 this.cbFire1.Checked = false;
@@ -330,7 +326,7 @@ namespace E3000Communicator
                 this.cbFire1.Checked = true;
             }
 
-          
+
             if (!up.upi.pressSkip)
             {
                 this.cbPress.Checked = false;
@@ -340,7 +336,7 @@ namespace E3000Communicator
                 this.cbPress.Checked = true;
             }
 
-           
+
             if (!up.upi.cool1Skip)
             {
                 this.cbCool1.Checked = false;
@@ -350,8 +346,8 @@ namespace E3000Communicator
                 this.cbCool1.Checked = true;
             }
 
-           
-         
+
+
             if (use.upi.errors.Count != 0) return;
             verifyDisable();
             redraw(use);
@@ -360,8 +356,8 @@ namespace E3000Communicator
 
         private void cbDry2_CheckedChanged(object sender, EventArgs e)
         {
-         
-         //   redraw(use);
+
+            //   redraw(use);
         }
 
         private void cbFire1_CheckedChanged(object sender, EventArgs e)
@@ -375,7 +371,7 @@ namespace E3000Communicator
                 this.use.upi.fire1Skip = false;
             }
             verifying();
-         //   redraw(use);
+            //   redraw(use);
         }
 
         private void cbCool1_CheckedChanged(object sender, EventArgs e)
@@ -389,7 +385,7 @@ namespace E3000Communicator
                 this.use.upi.cool1Skip = false;
             }
             verifying();
-       //     redraw(use);
+            //     redraw(use);
 
         }
 
@@ -404,13 +400,13 @@ namespace E3000Communicator
                 this.use.upi.pressSkip = false;
             }
             verifying();
-        //    redraw(use);
+            //    redraw(use);
 
         }
 
         private void cbVac_CheckedChanged(object sender, EventArgs e)
         {
-           
+
 
         }
         private void verifyEnable()
@@ -422,7 +418,7 @@ namespace E3000Communicator
             cbFire1.Enabled = false;
             cbPress.Enabled = false;
             cbCool1.Enabled = false;
-           
+
         }
         private void verifyDisable()
         {
@@ -433,7 +429,7 @@ namespace E3000Communicator
             cbFire1.Enabled = true;
             cbPress.Enabled = true;
             cbCool1.Enabled = true;
-         
+
         }
         private void tbIdleTempVal_TextChanged(object sender, EventArgs e)
         {
@@ -562,7 +558,7 @@ namespace E3000Communicator
             tbProgramNameVal.AppendText(n);
             if (n.Length > 24)
             {
-                syntaxErrors.Add(" Program name > 24 chars : "+n);
+                syntaxErrors.Add(" Program name > 24 chars : " + n);
             }
             int i = 1;
             foreach (char ch in n)
@@ -606,7 +602,7 @@ namespace E3000Communicator
             {
                 try
                 {
-                    int j = Int16.Parse(l.Substring(0,2));
+                    int j = Int16.Parse(l.Substring(0, 2));
                 }
                 catch
                 {
@@ -638,18 +634,18 @@ namespace E3000Communicator
         {
             string lx = t.Text.Trim();
             return Int16.Parse(lx);
-           
+
         }
         int setT(TextBox t, string l)
         {
             string lx = t.Text.Trim();
-            int j = Int16.Parse(lx.Substring(0, 2))*60;
+            int j = Int16.Parse(lx.Substring(0, 2)) * 60;
             return j + Int16.Parse(lx.Substring(3, 2));
         }
         string setTT(TextBox t, string l)
         {
             return t.Text.Trim();
-          
+
         }
         void verifying()
         {
@@ -661,7 +657,7 @@ namespace E3000Communicator
             syntaxTime(tbPredryTimeVal, "Predry Time");
             syntaxTime(tbDryTimeVal, "Close Time");
 
-          
+
 
             syntaxDigit(tbFire1RateVal, "Fire1 Rate");
             syntaxDigit(tbFire1TempVal, "Fire1 Temp");
@@ -676,14 +672,14 @@ namespace E3000Communicator
 
             syntaxTime(tbCool2TimeVal, "Open Time");
 
-         
+
             syntaxTime(tbPressTimeVal, "Press Time");
 
             syntaxDigit(tbVacRunTempVal, "Vac Run Temp");
-           
+
             syntaxDigit(tbVacStopTempVal, "Vac Stop Temp");
             syntaxTime(tbVacStopTimeVal, "Vac Stop Time");
-          
+
             syntaxName();
 
 
@@ -703,7 +699,7 @@ namespace E3000Communicator
             use.upi.dry1Time = setT(tbDryTimeVal, "Close Time");
             use.upi.dry1TimeText = setTT(tbDryTimeVal, "Close Time");
 
-        
+
 
             use.upi.fire1Rate = setI(tbFire1RateVal, "Fire1 Rate");
             use.upi.fire1Temp = setI(tbFire1TempVal, "Fire1 Temp");
@@ -722,16 +718,16 @@ namespace E3000Communicator
             use.upi.cool2Time = setT(tbCool2TimeVal, "Open Time");
             use.upi.cool2TimeText = setTT(tbCool2TimeVal, "Open Time");
 
-       
+
             use.upi.pressTime = setT(tbPressTimeVal, "Press Time");
             use.upi.pressTimeText = setTT(tbPressTimeVal, "Press Time");
 
             use.upi.vacRunTemp = setI(tbVacRunTempVal, "Vac Run Temp");
-           
+
             use.upi.vacStopTemp = setI(tbVacStopTempVal, "Vac Stop Temp");
             use.upi.vacStopTime = setT(tbVacStopTimeVal, "Vac Stop Time");
             use.upi.vacStopTimeText = setTT(tbVacStopTimeVal, "Vac Stop Time");
-         
+
             string zz = tbProgramNameVal.Text.TrimEnd();
             int ii;
             for (ii = 0; ii < 24; ii++)
@@ -756,7 +752,7 @@ namespace E3000Communicator
                 }
                 return;
             }
-        //    int qq = use.upi.number;
+            //    int qq = use.upi.number;
             int qq = listBoxSourcePrograms.SelectedIndex;
             E1000P.programs[use.upi.number] = use.upi;
             makeActiveList(qq);
@@ -765,7 +761,7 @@ namespace E3000Communicator
             //   listBoxSourcePrograms.SelectedIndex = qq;
             redraw(use);
             verifyDisable();
-           
+
         }
         private void buttonVerify_Click(object sender, EventArgs e)
         {
@@ -832,19 +828,19 @@ namespace E3000Communicator
             if (!use.upi.pressSkip)
             {
                 xSections = xSections + 1.0f;
-              //  ySections = ySections + 1;
+                //  ySections = ySections + 1;
             }
             if (!use.upi.cool1Skip)
             {
                 xSections = xSections + 1.0f;
-              //  ySections = ySections + 1;
+                //  ySections = ySections + 1;
             }
             int yMax = pb.Size.Height;
             int xMax = pb.Size.Width;
             xStep = (int)((xMax - 10) / xSections);
             int yStep = (int)((yMax - 10) / ySections);
 
-            int x =  5; // draw oredry
+            int x = 5; // draw oredry
             int y = yMax - 5;
             int xEnd = x + xStep;
             int yEnd = y;
@@ -859,7 +855,7 @@ namespace E3000Communicator
             SolidBrush drawBrush = new SolidBrush(Color.Gray);
 
             // Create point for upper-left corner of drawing.
-            PointF drawPoint = new PointF(x+10, y-20);
+            PointF drawPoint = new PointF(x + 10, y - 20);
 
             // Draw string to screen.
             g.DrawString(drawString, drawFont, drawBrush, drawPoint);
@@ -878,8 +874,8 @@ namespace E3000Communicator
             drawString = "Close";
 
             // Create font and brush.
-             drawFont = new Font("Arial", 12);
-             drawBrush = new SolidBrush(Color.Black);
+            drawFont = new Font("Arial", 12);
+            drawBrush = new SolidBrush(Color.Black);
 
             // Create point for upper-left corner of drawing.
             drawPoint = new PointF(x + 10, y - 20);
@@ -889,14 +885,14 @@ namespace E3000Communicator
             drawBrush.Dispose();
             pp.Dispose();
 
-         
+
             xVacStartSearch = xEnd;
             xVacEndSearch = -1;
             xVacStart = -1;
             xVacEnd = -1;
             tVacStartSearch = use.upi.entryTemp;
             tVacEndSearch = use.upi.fire2Temp;
-       
+
             if (!use.upi.fire1Skip)
             {
                 x = xEnd; // fire1 rise
@@ -916,8 +912,8 @@ namespace E3000Communicator
                 //    pp.Width = 6;
                 g.DrawLine(pp, x, y, xEnd, yEnd);
 
-         //       xVacStartSearch = xEnd;
-         //       tVacStartSearch = use.upi.fire1Temp;
+                //       xVacStartSearch = xEnd;
+                //       tVacStartSearch = use.upi.fire1Temp;
                 // Create string to draw.
                 drawString = "Fire1";
 
@@ -953,7 +949,7 @@ namespace E3000Communicator
 
             xVacEndSearch = xEnd;
 
-          
+
             // Create string to draw.
             drawString = "Fire2";
 
@@ -971,7 +967,7 @@ namespace E3000Communicator
 
             if (!use.upi.pressSkip)
             {
-             
+
 
                 x = xEnd; // press hold
                 y = yEnd;
@@ -1002,7 +998,7 @@ namespace E3000Communicator
                 x = xEnd; // cool1 fall
                 y = yEnd;
                 xEnd = x + xStep;
-                yEnd = y + (int)(yStep*0.5f);
+                yEnd = y + (int)(yStep * 0.5f);
                 pp = new Pen(Color.LightBlue);
                 pp.Width = 6;
                 g.DrawLine(pp, x, y, xEnd, yEnd);
@@ -1014,14 +1010,14 @@ namespace E3000Communicator
                 drawBrush = new SolidBrush(Color.LightBlue);
 
                 // Create point for upper-left corner of drawing.
-                drawPoint = new PointF(x + 25, y-5 );
+                drawPoint = new PointF(x + 25, y - 5);
 
                 // Draw string to screen.
                 g.DrawString(drawString, drawFont, drawBrush, drawPoint);
                 drawBrush.Dispose();
                 pp.Dispose();
 
-              
+
             }
 
             x = xEnd; // open
@@ -1039,7 +1035,7 @@ namespace E3000Communicator
             drawBrush = new SolidBrush(Color.LightGreen);
 
             // Create point for upper-left corner of drawing.
-            drawPoint = new PointF(x + 20, y-5 );
+            drawPoint = new PointF(x + 20, y - 5);
 
             // Draw string to screen.
             g.DrawString(drawString, drawFont, drawBrush, drawPoint);
@@ -1058,13 +1054,13 @@ namespace E3000Communicator
             }
             else
             {
-             //   xVacEnd = xVacEndSearch;
-             //   xVacStart = xVacStartSearch;
+                //   xVacEnd = xVacEndSearch;
+                //   xVacStart = xVacStartSearch;
                 makeVacuum();
-                
+
             }
 
-           
+
             drawVacLine(g);
         }
 
@@ -1074,7 +1070,7 @@ namespace E3000Communicator
             int yMax = pb.Size.Height;
             Pen pp = new Pen(Color.Black);
             pp.Width = 2;
-            g.DrawLine(pp, xVacStart, 5, xVacStart, yMax-5);
+            g.DrawLine(pp, xVacStart, 5, xVacStart, yMax - 5);
             g.DrawLine(pp, xVacEnd, 5, xVacEnd, yMax - 5);
             pp.Width = 8;
             g.DrawLine(pp, xVacStart, yMax - 15, xVacEnd, yMax - 15);
@@ -1093,7 +1089,7 @@ namespace E3000Communicator
             g.DrawString(drawString, drawFont, drawBrush, drawPoint);
             drawBrush.Dispose();
              */
-           // pp.Dispose();
+            // pp.Dispose();
 
         }
         static int vacMode;
@@ -1104,7 +1100,7 @@ namespace E3000Communicator
         void rise(int startT, int endT, int rate)
         {
             int j;
-            float time = ((float)endT - (float)startT) / ((float)rate/60.0f);
+            float time = ((float)endT - (float)startT) / ((float)rate / 60.0f);
             float deltaTime = time / xStep;
             float deltaTemp = ((float)endT - (float)startT) / xStep;
             for (j = 0; j < xStep; j++)

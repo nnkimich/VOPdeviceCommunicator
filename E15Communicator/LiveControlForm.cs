@@ -1,10 +1,5 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
 using System.Drawing;
-using System.Linq;
-using System.Text;
 using System.Windows.Forms;
 
 namespace E15Communicator
@@ -31,13 +26,13 @@ namespace E15Communicator
         public static int vacStopTemp = 0;
         public static bool viewTrueTemp = false;
         public static int oldCheckSum = 99999;
-        public static int newCheckSum=100000;
+        public static int newCheckSum = 100000;
         public static int percent;
         public static int str2hex(string sa, int index)
         {
-            
-            return Convert.ToInt32(sa.Substring(index,2),16);
-            
+
+            return Convert.ToInt32(sa.Substring(index, 2), 16);
+
         }
         public int str3hex(string sa, int index)
         {
@@ -53,22 +48,22 @@ namespace E15Communicator
         }
         public string prTime(int t)
         {
-            int hour, min,time;
-            string z="";
+            int hour, min, time;
+            string z = "";
             time = t;
             if (time > 3600)
             {
-                z=string.Format("{0:D1}:",time/3600);
+                z = string.Format("{0:D1}:", time / 3600);
                 time = time % 3600;
             }
             hour = time / 60;
             min = time % 60;
-            return z+string.Format("{0:D2}:{1:D2}", hour, min);
+            return z + string.Format("{0:D2}:{1:D2}", hour, min);
         }
         public void processProgramData(string sa)
         {
 
-            if (sa[0] != 'J'||sa.Length!=56) return;
+            if (sa[0] != 'J' || sa.Length != 56) return;
             textBox1ProgramData.Clear();
             curProg = str2hex(sa, 1);
             textBox1ProgramData.AppendText("CurProg=" + curProg.ToString() + "   PrgName=" + sa.Substring(3, 8) + "|\r\n");
@@ -76,7 +71,7 @@ namespace E15Communicator
             dryTime = str3hex(sa, 20);
             idleTemp = str3hex(sa, 11);
             predryTime = str3hex(sa, 17);
-            textBox1ProgramData.AppendText("IdleTemp=" + idleTemp.ToString()  + "\r\n");
+            textBox1ProgramData.AppendText("IdleTemp=" + idleTemp.ToString() + "\r\n");
             textBox1ProgramData.AppendText("DryTemp=" + dryTemp.ToString() + "  PreDryTime=" + prTime(predryTime) + " DryTime=" + prTime(dryTime) + "\r\n");
             fireRate = str2hex(sa, 23);
             fireTemp = str3hex(sa, 25);
@@ -84,7 +79,7 @@ namespace E15Communicator
             textBox1ProgramData.AppendText("RiseRate=" + fireRate.ToString() + "  FireTemp=" + fireTemp.ToString() + " FireTime=" + prTime(fireTime) + "\r\n");
             cool1Time = str3hex(sa, 31);
             cool2Time = str3hex(sa, 34);
-            textBox1ProgramData.AppendText("Cool1Time=" + prTime(cool1Time) + "  Cool2Time=" + prTime(cool2Time)  + "\r\n");
+            textBox1ProgramData.AppendText("Cool1Time=" + prTime(cool1Time) + "  Cool2Time=" + prTime(cool2Time) + "\r\n");
             vacRunTime = str3hex(sa, 43);
             vacRunTemp = str3hex(sa, 40);
             textBox1ProgramData.AppendText("VacRunTemp=" + vacRunTemp.ToString() + "  VacRunTime=" + prTime(vacRunTime) + "\r\n");
@@ -96,16 +91,16 @@ namespace E15Communicator
             richTextBoxParam.Clear();
             labelPredry.ForeColor = Color.LightSlateGray;
             labelPredry.BackColor = Color.White;
-            labelPredry.Text = "PreDryTemp=" + dryTemp.ToString() + " PreDryTime=" + prTime(predryTime)+" -> predrying";
+            labelPredry.Text = "PreDryTemp=" + dryTemp.ToString() + " PreDryTime=" + prTime(predryTime) + " -> predrying";
             labelDry.ForeColor = Color.Black;
             labelDry.BackColor = Color.White;
-            labelDry.Text = "DryTemp=" + dryTemp.ToString() + " DryTime=" + prTime(dryTime)+" ->closing";
+            labelDry.Text = "DryTemp=" + dryTemp.ToString() + " DryTime=" + prTime(dryTime) + " ->closing";
             labelRising.ForeColor = Color.Orange;
             labelRising.BackColor = Color.White;
             labelRising.Text = "RiseRate=" + fireRate.ToString() + " C/min to  FireTemp=" + fireTemp.ToString() + " ->rising to FireTemp";
             labelFiring.ForeColor = Color.Red;
             labelFiring.BackColor = Color.White;
-            labelFiring.Text = "FireTemp=" + fireTemp.ToString() + " FireTime=" + prTime(fireTime)+" ->firing";
+            labelFiring.Text = "FireTemp=" + fireTemp.ToString() + " FireTime=" + prTime(fireTime) + " ->firing";
             labelCool1.ForeColor = Color.LightGreen;
             labelCool1.BackColor = Color.White;
             labelCool1.Text = "Cool1Time=" + prTime(cool1Time) + " -> cooling";
@@ -118,9 +113,9 @@ namespace E15Communicator
             labelVacStop.ForeColor = Color.Blue;
             labelVacStop.BackColor = Color.White;
             labelVacStop.Text = "VacStopTemp=" + vacStopTemp.ToString() + "  VacStopTime=" + prTime(vacStopTime) + " -> stop Vacuum";
-           
 
-           
+
+
         }
         void butonsControl(int mode)
         {
@@ -158,19 +153,19 @@ namespace E15Communicator
                 curTemp = str3hex(sa, 21);
             }
             textBoxTemp.Clear();
-            textBoxTemp.AppendText(string.Format("{0:D4}",curTemp));
+            textBoxTemp.AppendText(string.Format("{0:D4}", curTemp));
             int curVac = str2hex(sa, 9);
             textBoxVac.Clear();
             textBoxVac.AppendText(string.Format("{0:D3}", curVac));
             int fullTimer = str4hex(sa, 24);
             newCheckSum = str4hex(sa, 28);
-            int timer = fullTimer-str4hex(sa, 14);
+            int timer = fullTimer - str4hex(sa, 14);
             textBoxProgramTimer.Clear();
             percent = (int)(((float)timer * 100.0f) / ((float)fullTimer));
-            textBoxProgramTimer.AppendText(prTime(timer) + " " + prTime(fullTimer)+" "+string.Format("{0:D3}%",percent));
+            textBoxProgramTimer.AppendText(prTime(timer) + " " + prTime(fullTimer) + " " + string.Format("{0:D3}%", percent));
             int modeA = str2hex(sa, 3);
             byte stageMode = (byte)modeA;
-            if ((stageMode & 128)>0 )
+            if ((stageMode & 128) > 0)
             {
                 pictureBoxSensorUp.BackColor = Color.LightGreen;
             }
@@ -194,7 +189,7 @@ namespace E15Communicator
             {
                 pictureBoxSensorDry.BackColor = Color.White;
             }
-            
+
             if ((stageMode & 16) > 0)
             {
                 isPosValid = true;
@@ -207,7 +202,7 @@ namespace E15Communicator
             if (isPosValid)
             {
                 textBoxPosition.Clear();
-                textBoxPosition.AppendText(string.Format("{0:D4}",tablePosition));
+                textBoxPosition.AppendText(string.Format("{0:D4}", tablePosition));
             }
             else
             {
@@ -288,7 +283,7 @@ namespace E15Communicator
             {
                 q = "Open";
             }
-            else 
+            else
             {
                 q = "unknown";
             }
@@ -364,7 +359,7 @@ namespace E15Communicator
 
         private void timer1_Tick(object sender, EventArgs e)
         {
-           // SerialPortTest.SerialPortTest.myPort.WriteLine("");
+            // SerialPortTest.SerialPortTest.myPort.WriteLine("");
             String sa = null;
             SerialPortTest.SerialPortTest.clearRxBuffer();
             while ((sa = SerialPortTest.SerialPortTest.getLineFromRS232()) != null) ;
@@ -375,7 +370,7 @@ namespace E15Communicator
                 //textBoxLiveControl.AppendText(sa + "LEN=" + sa.Length.ToString() + "\r\n");
                 // processProgramData(sa);
                 processStatus(sa);
-                if (curProg != curProgStatus||oldCheckSum!=newCheckSum)
+                if (curProg != curProgStatus || oldCheckSum != newCheckSum)
                 {
                     //textBoxLiveControl.AppendText(curProg.ToString()+"   "+curProgStatus.ToString());
                     SerialPortTest.SerialPortTest.clearRxBuffer();
@@ -389,7 +384,7 @@ namespace E15Communicator
                         oldCheckSum = newCheckSum;
                     }
                 }
-                
+
 
             }
         }
@@ -405,9 +400,9 @@ namespace E15Communicator
             if (sa != null)
             {
                 //textBoxLiveControl.AppendText(sa + "LEN=" + sa.Length.ToString() + "\r\n");
-                 processProgramData(sa);
-                 oldCheckSum = newCheckSum;
-               // processStatus(sa);
+                processProgramData(sa);
+                oldCheckSum = newCheckSum;
+                // processStatus(sa);
             }
             timer1.Enabled = true;
             timer1.Start();
@@ -468,9 +463,9 @@ namespace E15Communicator
             if (sa != null)
             {
                 //textBoxLiveControl.AppendText(sa + "LEN="+sa.Length.ToString()+"\r\n");
-               // processProgramData(sa);
+                // processProgramData(sa);
                 processStatus(sa);
-              
+
             }
         }
 
@@ -503,11 +498,11 @@ namespace E15Communicator
                 bb.Dispose();
             }
         }
-      
+
         int programTime()
         {
-            int pTime=0;
-            pTime = predryTime+fireTime+cool1Time;
+            int pTime = 0;
+            pTime = predryTime + fireTime + cool1Time;
             if (dryTime < 10) pTime = pTime + 10;
             else pTime = pTime + dryTime;
             if (cool2Time < 7) pTime = pTime + 7;
@@ -516,7 +511,7 @@ namespace E15Communicator
             pTime = pTime + (int)riseTime;
             return pTime;
         }
-        int vacStartTime()  
+        int vacStartTime()
         {
             int pTime = 0;
             int temp;
@@ -525,7 +520,7 @@ namespace E15Communicator
             if (vacRunTemp > fireTemp) return 0;
             if (vacRunTemp < dryTemp)
             {
-                temp = predryTime+dryTimeTrue;
+                temp = predryTime + dryTimeTrue;
             }
             else
             {
@@ -536,14 +531,14 @@ namespace E15Communicator
             preCool1Time = predryTime + dryTimeTrue + (int)(((fireTemp - dryTemp) * 60.0f) / fireRate) + fireTime;
             if (temp > preCool1Time) return 0;
             return temp;
-                    
+
         }
         int vacEndTime()
         {
             int pTime = 0;
             int temp;
             float riseTime;
-            int preCool1Time = predryTime + dryTimeTrue + (int)(((fireTemp - dryTemp) * 60.0f) / fireRate) + fireTime; 
+            int preCool1Time = predryTime + dryTimeTrue + (int)(((fireTemp - dryTemp) * 60.0f) / fireRate) + fireTime;
             if (vacStopTemp > fireTemp) return preCool1Time;
             if (vacStopTemp < dryTemp)
             {
@@ -565,22 +560,22 @@ namespace E15Communicator
             int fTime = programTime();
             int yMax = pictureBoxGrafic.Size.Height;
             int xMax = pictureBoxGrafic.Size.Width;
-            int yFireTemp =(int) (yMax * 0.02f);
+            int yFireTemp = (int)(yMax * 0.02f);
             int yDryTemp = (int)(yMax * 0.92f);
             int yCoolTemp = (int)(yMax * 0.10f);
             int xStart = (int)(xMax * 0.01f);
             int xEnd = (int)(xMax * 0.99f);
             float xK = ((float)(xEnd - xStart)) / fTime;
-            int xPreDry = (int)(predryTime*xK)+xStart;
+            int xPreDry = (int)(predryTime * xK) + xStart;
             dryTimeTrue = dryTime;
             if (dryTimeTrue < 10) dryTimeTrue = 10;
             int xDry = (int)(dryTimeTrue * xK) + xPreDry;
-            int riseTime =(int) (((fireTemp - dryTemp) * 60.0f) / fireRate);
+            int riseTime = (int)(((fireTemp - dryTemp) * 60.0f) / fireRate);
             int xFire = (int)(riseTime * xK) + xDry;
             int xFireEnd = (int)(fireTime * xK) + xFire;
             int xCool1 = (int)(cool1Time * xK) + xFireEnd;
             Pen pp = new Pen(Color.LightSlateGray);
-            pp.Width=6;
+            pp.Width = 6;
             g.DrawLine(pp, xStart, yDryTemp, xPreDry, yDryTemp);
             pp.Dispose();
             pp = new Pen(Color.Black);
@@ -607,23 +602,23 @@ namespace E15Communicator
             if (vacStart != 0)
             {
                 int vacStop = vacEndTime();
-                int xStartV = (int)(vacStart * xK) ;
+                int xStartV = (int)(vacStart * xK);
                 int xEndV = (int)(vacStop * xK);
                 pp = new Pen(Color.Blue);
                 pp.Width = 10;
-                g.DrawLine(pp, xStartV, yDryTemp+5, xEndV, yDryTemp+5);
+                g.DrawLine(pp, xStartV, yDryTemp + 5, xEndV, yDryTemp + 5);
                 pp.Width = 1;
-                g.DrawLine(pp, xEndV, yDryTemp + 5,xEndV,0);
+                g.DrawLine(pp, xEndV, yDryTemp + 5, xEndV, 0);
                 pp.Dispose();
             }
-            float per=(float)percent/100.0f;
-            per=per*(xEnd+xStart)+xStart;
-           // int xCur = (int)((float(percent)/100.f) + xStart;
+            float per = (float)percent / 100.0f;
+            per = per * (xEnd + xStart) + xStart;
+            // int xCur = (int)((float(percent)/100.f) + xStart;
             int xCur = (int)per;
-        //    textBoxVacuumMode.AppendText(" " + xCur.ToString());
+            //    textBoxVacuumMode.AppendText(" " + xCur.ToString());
             pp = new Pen(Color.Red);
             pp.Width = 1;
-            g.DrawLine(pp, xCur, 2, xCur, yMax-2);
+            g.DrawLine(pp, xCur, 2, xCur, yMax - 2);
             pp.Dispose();
         }
 
@@ -677,16 +672,16 @@ namespace E15Communicator
             int xStart = (int)(xMax * 0.01f);
             int xEnd = (int)(xMax * 0.99f);
             float xK = ((float)(xEnd - xStart)) / fTime;
-            int xSizeF =(int) (((float)percent / 100.0f) *(xEnd - xStart) + xStart); ;
-             Brush bb = new SolidBrush(Color.Red);
-             if (percent > 20)
-             {
-                 g.FillRectangle(bb, xStart, 0, xSizeF, yMax);
-             }
-             else
-             {
-                 g.FillRectangle(bb, xStart, 0, xSizeF, yMax-1);
-             }
+            int xSizeF = (int)(((float)percent / 100.0f) * (xEnd - xStart) + xStart); ;
+            Brush bb = new SolidBrush(Color.Red);
+            if (percent > 20)
+            {
+                g.FillRectangle(bb, xStart, 0, xSizeF, yMax);
+            }
+            else
+            {
+                g.FillRectangle(bb, xStart, 0, xSizeF, yMax - 1);
+            }
             bb.Dispose();
         }
 
@@ -699,6 +694,6 @@ namespace E15Communicator
         {
 
         }
-        
+
     }
 }

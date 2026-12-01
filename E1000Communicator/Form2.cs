@@ -1,13 +1,8 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Windows.Forms;
 using System.IO;
 using System.Threading;
+using System.Windows.Forms;
 
 namespace E1000Communicator
 {
@@ -413,7 +408,7 @@ namespace E1000Communicator
                     continue;
                 }
                 int index = sa.IndexOf("00 IDTP");
-                sa = sa.Substring(index-1, sa.Length - index+1);
+                sa = sa.Substring(index - 1, sa.Length - index + 1);
                 receiveProgramFile.Add(sa);
                 textBox1.AppendText("\r\n" + sa + "\r\n");
                 break;
@@ -494,13 +489,13 @@ namespace E1000Communicator
                 sendProgramFile.Clear();
                 using (StreamReader sr = new StreamReader(fileName, System.Text.Encoding.UTF8))
                 {
-                 //   int iLine = 1;
-                 //   int bCount = 0;
-                 //   int recType = 0;
+                    //   int iLine = 1;
+                    //   int bCount = 0;
+                    //   int recType = 0;
 
                     while ((line = sr.ReadLine()) != null)
                     {
-                        if ( line.Contains(" IDTP=") && line.EndsWith("#"))
+                        if (line.Contains(" IDTP=") && line.EndsWith("#"))
                         {
                             sendProgramFile.Add(line);
                         }
@@ -512,7 +507,7 @@ namespace E1000Communicator
                     }
                     sendProgramFile.Add("$");
                     fullUserProgram E1000P = new fullUserProgram(Form2.sendProgramFile);
-                    if (E1000P.errorsCount == 0&&E1000P.activePrograms!=0)
+                    if (E1000P.errorsCount == 0 && E1000P.activePrograms != 0)
                     {
                         printSendProgramFileHelp();
                         button5.Enabled = true;
@@ -535,7 +530,7 @@ namespace E1000Communicator
                     else
                     {
                         textBox1.Clear();
-                        textBox1.AppendText("File : " + fileName+ " contains no active programs\r\n");
+                        textBox1.AppendText("File : " + fileName + " contains no active programs\r\n");
                     }
                     //   foreach (String s in sFile)
                     //   {
@@ -581,7 +576,7 @@ namespace E1000Communicator
             while ((sa = SerialPortTest.SerialPortTest.getLineFromRS232()) != null) ;
             int seconds = 0;
             receiveLogFile.Clear();
-          //  int printCount = 0;
+            //  int printCount = 0;
             while (true)
             {
                 sa = SerialPortTest.SerialPortTest.getLineFromRS232WithTimeout(200);
@@ -700,7 +695,7 @@ namespace E1000Communicator
                 if (!s.Equals("$"))
                 {
                     this.Invoke(new StringParamDelegate(AppendTextToTextBox), new object[] { "send line : " + s.Substring(0, 40) + "\r\n" });
-                    
+
                 }
 
 
@@ -768,12 +763,12 @@ namespace E1000Communicator
                 if ((sa = SerialPortTest.SerialPortTest.getLineFromRS232WithTimeout(300)) == null)
                 {
                     this.Invoke(new StringParamDelegate(AppendTextToTextBox), new object[] { "line:" + i + "  _____________  " + s });
-                    
+
                 }
                 else
                 {
                     this.Invoke(new StringParamDelegate(AppendTextToTextBox), new object[] { "line:" + i + "  " + sa + "  " + s });
-                    
+
                 }
                 i++;
             }
@@ -786,7 +781,7 @@ namespace E1000Communicator
             while ((sa = SerialPortTest.SerialPortTest.getLineFromRS232()) != null) ;
             int seconds = 0;
             receiveProgramFile.Clear();
-          //  int printCount = 0;
+            //  int printCount = 0;
             while (true)
             {
                 sa = SerialPortTest.SerialPortTest.getLineFromRS232WithTimeout(200);
@@ -824,9 +819,9 @@ namespace E1000Communicator
                     continue;
                 }
                 int index = sa.IndexOf("00 IDTP");
-                sa = sa.Substring(index-1, sa.Length - index+1);
+                sa = sa.Substring(index - 1, sa.Length - index + 1);
                 receiveProgramFile.Add(sa);
-                this.Invoke(new StringParamDelegate(AppendTextToTextBox), new object[] { "\r\n"+sa + "\r\n" });
+                this.Invoke(new StringParamDelegate(AppendTextToTextBox), new object[] { "\r\n" + sa + "\r\n" });
                 break;
 
             }
@@ -866,7 +861,7 @@ namespace E1000Communicator
             {
                 this.Invoke(new NoParamDelegate(RestoreButonEnableStatus));
                 this.Invoke(new NoParamDelegate(saveReceivedUserProgramsEnable));
-                
+
             }
             /*
             foreach (string l in receiveProgramFile)
@@ -884,7 +879,7 @@ namespace E1000Communicator
             while ((sa = SerialPortTest.SerialPortTest.getLineFromRS232()) != null) ;
             int seconds = 0;
             receiveLogFile.Clear();
-          //  int printCount = 0;
+            //  int printCount = 0;
             while (true)
             {
                 sa = SerialPortTest.SerialPortTest.getLineFromRS232WithTimeout(200);
@@ -1038,7 +1033,7 @@ namespace E1000Communicator
             {
                 receiveThread.Abort();
                 RestoreButonEnableStatus();
-                
+
             }
         }
 
@@ -1069,7 +1064,7 @@ namespace E1000Communicator
             receiveThread = new Thread(new ThreadStart(ReceiveUserProgramsFileDelegateMethod));
             receiveThread.IsBackground = true;
             receiveThread.Start();
-            
+
         }
 
         private void button2_Click(object sender, EventArgs e)
@@ -1084,7 +1079,7 @@ namespace E1000Communicator
             receiveThread = new Thread(new ThreadStart(UpdateDelegateMethod));
             receiveThread.IsBackground = true;
             receiveThread.Start();
-            
+
         }
 
         private void button5_Click(object sender, EventArgs e)
@@ -1098,21 +1093,21 @@ namespace E1000Communicator
             receiveThread = new Thread(new ThreadStart(SendUserProgramsDelegateMethod));
             receiveThread.IsBackground = true;
             receiveThread.Start();
-           
+
 
         }
 
         private void button9_Click_1(object sender, EventArgs e)
         {
             FormEditorUserPrograms FormEditor = new FormEditorUserPrograms();
-            string caption=null;
+            string caption = null;
             if (SerialPortTest.SerialPortTest.furnaceType == SerialPortTest.FurnaceType.E10)
             {
                 caption = "Edit User Programs for E10 furnace";
             }
             else if (SerialPortTest.SerialPortTest.furnaceType == SerialPortTest.FurnaceType.E1000)
             {
-                caption = "Edit User Programs for E1000/pressceramic furnace File :"+fileNamesave;
+                caption = "Edit User Programs for E1000/pressceramic furnace File :" + fileNamesave;
             }
             // else if (SerialPortTest.SerialPortTest.furnaceType == SerialPortTest.FurnaceType.ZMS)
             // {
@@ -1127,7 +1122,7 @@ namespace E1000Communicator
             FormEditor.ShowDialog();
         }
 
-       
+
 
 
 

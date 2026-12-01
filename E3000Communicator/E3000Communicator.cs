@@ -1,16 +1,11 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
+﻿using SerialPortTest;
+using System;
 using System.Windows.Forms;
-using SerialPortTest;
-using System.Runtime.Serialization;
-using System.Runtime.Serialization.Formatters.Binary;
-using System.IO;
 
 namespace E3000Communicator
 {
-   
- 
+
+
     public class E1000CommunicatorData
     {
         public static string[] devIn = Win32DeviceMgmt.GetAllComPortsList();

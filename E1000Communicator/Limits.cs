@@ -1,9 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-
-namespace E1000Communicator
+﻿namespace E1000Communicator
 {
     public class Limits
     {
@@ -57,6 +52,6 @@ namespace E1000Communicator
             uCool1Temp = u.fire2Temp - 20;
             dCool1Temp = u.entryTemp + 20;
         }
-            
+
     }
 }

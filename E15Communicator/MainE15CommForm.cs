@@ -1,13 +1,8 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Windows.Forms;
 using System.IO;
 using System.Threading;
+using System.Windows.Forms;
 
 namespace E15Communicator
 {
@@ -736,16 +731,16 @@ namespace E15Communicator
                 sa = SerialPortTest.SerialPortTest.getLineFromRS232WithTimeout(1000);
                 if (sa == null)
                 {
-                   
-                        error("Timeout in waiting for USB Serial port transfer\r", 5);
-                     
+
+                    error("Timeout in waiting for USB Serial port transfer\r", 5);
+
                 }
-                this.Invoke(new StringParamDelegate(AppendTextToTextBox), new object[] {"R: "+ sa + "\r\n" });
+                this.Invoke(new StringParamDelegate(AppendTextToTextBox), new object[] { "R: " + sa + "\r\n" });
                 if (aa[0] != sa[0])
                 {
                     this.Invoke(new StringParamDelegate(AppendTextToTextBox), new object[] { "Error line :\r\n" });
-                    this.Invoke(new StringParamDelegate(AppendTextToTextBox), new object[] {  aa + "\r\n" });
-                    error("Error : "+sa, 5);
+                    this.Invoke(new StringParamDelegate(AppendTextToTextBox), new object[] { aa + "\r\n" });
+                    error("Error : " + sa, 5);
                 }
                 while ((sa = SerialPortTest.SerialPortTest.getLineFromRS232()) != null) ;
                 delayMs(100);

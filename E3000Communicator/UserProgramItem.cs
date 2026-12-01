@@ -1,11 +1,8 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using SerialPortTest;
+using System.IO;
 using System.Runtime.Serialization;
 using System.Runtime.Serialization.Formatters.Binary;
-using System.IO;
 
 namespace E3000Communicator
 {
@@ -150,13 +147,13 @@ namespace E3000Communicator
                 s = s + pr232digit(this.vacStopTime, 4);
 
                 s = s + "S";
-                s = s + string.Format("{0:0}",j);
+                s = s + string.Format("{0:0}", j);
                 s = s + "#";
 
             }
             return s;
         }
-        public  string timeToString(int time)
+        public string timeToString(int time)
         {
             return String.Format("{0:D2}:{1:D2}", time / 60, time % 60);
         }
@@ -179,7 +176,7 @@ namespace E3000Communicator
                         + this.idleTemp + " EntryTemp= " + this.entryTemp);
                     this.errors.Add(upr);
                 }
-                if ((this.idleTemp > 700) )
+                if ((this.idleTemp > 700))
                 {
                     UserProgramError upr = new UserProgramError(131, "Idle temp error (>700) IdleTemp= "
                         + this.idleTemp + " Idle Temp= " + this.idleTemp);
@@ -491,10 +488,10 @@ namespace E3000Communicator
             this.fire1Temp = get4bytes(line, "TA");
             this.fire1Time = getTime(line, "VA", this.fire1TimeText);
 
-          
-           
+
+
             this.pressTime = getTime(line, "VP", this.pressTimeText);
-            int skips=Int16.Parse(line.Substring(line.Length-2,1));
+            int skips = Int16.Parse(line.Substring(line.Length - 2, 1));
 
             if ((skips & 1) == 1)
             {
@@ -597,13 +594,13 @@ namespace E3000Communicator
             int index = 0, mon = 0, sec = 0;
             index = line.IndexOf(param);
             mon = int.Parse(line.Substring(index + param.Length, 4));
-          //  sec = int.Parse(line.Substring(index + param.Length + 3, 2));
-            return mon ;
+            //  sec = int.Parse(line.Substring(index + param.Length + 3, 2));
+            return mon;
 
         }
         public static int getTime(string line, string param, string s)
         {
-            int index = 0, mon = 0, sec = 0,sum;
+            int index = 0, mon = 0, sec = 0, sum;
             index = line.IndexOf(param);
             sum = int.Parse(line.Substring(index + param.Length, 4));
             s = String.Format("{0:D2}:{1:D2}", sum / 60, sum % 60); ;

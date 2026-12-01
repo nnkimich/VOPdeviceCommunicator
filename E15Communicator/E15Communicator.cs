@@ -1,11 +1,10 @@
-﻿using System;
+﻿using SerialPortTest;
+using System;
 using System.Collections.Generic;
-using System.Linq;
-using System.Windows.Forms;
-using SerialPortTest;
+using System.IO;
 using System.Runtime.Serialization;
 using System.Runtime.Serialization.Formatters.Binary;
-using System.IO;
+using System.Windows.Forms;
 
 namespace E15Communicator
 {
@@ -80,8 +79,8 @@ namespace E15Communicator
             if (this.furnace == SerialPortTest.FurnaceType.E10)
             {
                 s = String.Format("P{0:D2} N={1} IDTP={2:D4} PRTM={3} DRTP={4:D4} DRTM={5} FRS={6:D3} FTP={7:D4} FTM={8} C1TM={9} C2TM={10} VL={11:D3} VRTP={12:D4} VRTM={13} VSTP={14:D4} VSTM={15}#",
-                    this.number,this.nameToString(),this.idleTemp,timeToString(this.preDryTime),this.entryTemp,timeToString(this.dry1Time),this.fire2Rate,
-                    this.fire2Temp,timeToString(this.fire2Time),timeToString(this.cool1Time),timeToString(this.cool2Time),this.vacLevel,this.vacRunTemp,timeToString(this.vacRunTime),this.vacStopTemp,timeToString(this.vacStopTime));
+                    this.number, this.nameToString(), this.idleTemp, timeToString(this.preDryTime), this.entryTemp, timeToString(this.dry1Time), this.fire2Rate,
+                    this.fire2Temp, timeToString(this.fire2Time), timeToString(this.cool1Time), timeToString(this.cool2Time), this.vacLevel, this.vacRunTemp, timeToString(this.vacRunTime), this.vacStopTemp, timeToString(this.vacStopTime));
             }
             else if (this.furnace == SerialPortTest.FurnaceType.E1000)
             {
@@ -259,7 +258,7 @@ namespace E15Communicator
                 checkTimeFormat(this.fire1TimeText, "FIRE1 TIME");
                 checkTimeFormat(this.pressTimeText, "PRESS TIME");
             }
-            
+
         }
         public string nameToString()
         {
@@ -439,14 +438,14 @@ namespace E15Communicator
             this.checkForErrors();
             this.isEmpty = false;
             this.originalLine = line;
-            if(this.errors.Count==0)
+            if (this.errors.Count == 0)
             {
-                this.textLine=this.getTextLine();
+                this.textLine = this.getTextLine();
                 if (!this.originalLine.Equals(this.textLine))
                 {
-                   
+
                     MainE15CommForm.error("Bad equals of text lines", 122);
-                    
+
                 }
             }
 

@@ -1,10 +1,5 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
 using System.Windows.Forms;
 
 namespace E3000Communicator
@@ -28,9 +23,9 @@ namespace E3000Communicator
             this.listBox1.Items.Clear();
             for (int i = 0; i < 251; i++)
             {
-              
-                    this.listBox1.Items.Add(FormEditorUserPrograms.E1000P.programs[i]);
-                
+
+                this.listBox1.Items.Add(FormEditorUserPrograms.E1000P.programs[i]);
+
 
             }
             this.listBox1.SelectedIndex = -1;

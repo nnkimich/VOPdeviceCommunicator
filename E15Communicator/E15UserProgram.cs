@@ -1,12 +1,8 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Windows.Forms;
-using SerialPortTest;
+using System.IO;
 using System.Runtime.Serialization;
 using System.Runtime.Serialization.Formatters.Binary;
-using System.IO;
 
 namespace E15Communicator
 {
@@ -250,7 +246,7 @@ namespace E15Communicator
             }
             else if (line[0] == 'J' || line.Length == 56)
             {
-                
+
                 curProg = str2hex(line, 1);
                 entryTemp = str3hex(line, 14);
                 dryTime = str3hex(line, 20);
@@ -279,7 +275,7 @@ namespace E15Communicator
                     this.name[j] = q[j];
                 }
                 this.checkForErrors();
-               
+
             }
             else
             {
@@ -288,7 +284,7 @@ namespace E15Communicator
                 this.errors.Add(upr);
                 return;
             }
-         
+
 
             //   PR=xx PTM~xx:xx PSTM=xxxx#";
 
